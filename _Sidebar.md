@@ -1,3 +1,5 @@
+🎖️ [Home](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki)
+
 ## Projektmanagement
 
 🎖️ [Projekthandbuch](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Projekthandbuch)
