@@ -1,7 +1,6 @@
 **Hier sind Richtlinien des Projekts für die Teammitglieder dokumentiert**
 
-## Vorwort
-Diese Richtlinien bieten eine umfassende Anleitung für die Nutzung unseres [G4-Get2Gether-Project](https://github.com/orgs/SE-TINF22B2/projects/9), um das Verständnis und die Benutzung für aller Teammitglieder zu generalisieren. Folgende Views sind in dem Project zu finden:
+Diese Richtlinien bieten eine umfassende Anleitung für die Nutzung unseres [G4-Get2Gether-Project](https://github.com/orgs/SE-TINF22B2/projects/9), um das Verständnis und die Benutzung für aller Teammitglieder zu generalisieren. Folgende Ansichten sind in dem Project zu finden:
 - Kanban
 - Backlog
 - Roadmap by Phase
