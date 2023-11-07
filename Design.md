@@ -1,0 +1,1 @@
+**Hier sind Designvorlagen und Ideen das Design betreffend hinterlegt**
