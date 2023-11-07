@@ -1,0 +1,1 @@
+**hier sind Grafiken zur Softwarearchitektur zusammengefasst**
