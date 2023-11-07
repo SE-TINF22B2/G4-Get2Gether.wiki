@@ -1,6 +1,6 @@
 ## Projektmanagement
 
-🎖️ [Projecthandbuch](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Projekthandbuch)
+🎖️ [Projekthandbuch](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Projekthandbuch)
      (hier sind Richtlinien des Projekts für die Teammitglieder dokumentiert)
 
 🎖️ [Anforderungen](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Anforderungen)
