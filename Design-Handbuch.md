@@ -1,23 +1,23 @@
-### Allgemein
+## Schrift
 Schriftart: Mada Font (https://www.cufonfonts.com/font/mada)
-Elementfenster: Eckenradius 20px
 Frame: 1440px breit; 1024px hoch
-Abstand zwischen Elementen (im Normalfall): 20px
 
-Schriftgröße Titel: 80px
-Schriftgröße Standardtext: 36px
-Schriftgröße Hinweise: 26px
+* Schriftgröße Titel: 80px
+* Schriftgröße Standardtext: 36px
+* Schriftgröße Hinweise: 26px
 
-Schriftfarbe: #121212 (schwarz)
-Hintergrundfarbe: #FAFAFA (weiß)
-Elementfenster: #F0F0F0 (hellgrau)
-**Hinweis:** später benutzerdefiniert
-Akzentfarbe 1: #264653 (dunkelblau)
-Akzentfarbe 2: #2A9D8F (Petrol)
-Akzentfarbe 3: #EEC37B (Gelb)
-Akzentfarbe 4: #E76F51 (Orange)
+## Farbe
+* Mainfarbe: benutzerdefiniert
+* Schriftfarbe: #121212 (schwarz) / Mainfarbe (wenn dunkel)
+* Schriftfarbe auf Main: #121212 (schwarz)(wenn Mainfabre hell) / #FAFAFA (weiß) (wenn Mainfarbe dunkel)
+* Akzentfarbe: benutzerdefiniert
+* Hintergrund-Akzentfarbe: #F0F0F0 (hellgrau)
+
+***
+
 
 ### Navigationsleiste
+_Rechten Seite: Abtrennung mit Rahmen 1px, abgerundete Ecken 20px, Mainfarbe_ <br>
 **_Profil_**
 
 - _Profilbild_ (Einstellungen, Logout)
@@ -36,23 +36,23 @@ Akzentfarbe 4: #E76F51 (Orange)
 - Auflistung der in der Vergangenheit liegenden _Events_ (Name, Datum und Uhrzeit)
 
 ### Eventseite
-_**Basisinformationen (oberes 1/3)**_
-
+_**Basisinformationen (oberes 1/2)**_ <br>
+_Jeweils Kasten: Mainfarbe, Abgerundete Ecken 20px, abstand zu anderen Elementen 20px <br>_
 - _Banner_(Profilbild/Farbe, Titel, Ort, Datum, Uhrzeit, Teilnehmer anzeigen, Link teilen, Bearbeiten, Verlassen)
 - _Beschreibung_ (ausklappbar, standard eingeklappt)
 
-_**Widgets (unteren 2/3)**_
+_**Widgets (unteres 2/2)**_
 scrollbar mit Tabs
 
-- _Widgetleiste_ (Widgetscroll-Tabs, Hinzufügen-Button)
+- _Widgetleiste_ (Widgetscroll-Tabs, Hinzufügen-Button) _Schrift in Akzentfarbe_
 - Widgetfenster
 
 ### Event Erstellen
-Overlay
-Abgerundete Ecken 20px
-Hingergrundfarbe #FAFAFA (weiß)
-(Scrollbar, benötigt bei Mobilansicht)
-Angular Material UI Komponenten
+_Overlay:_
+_Abgerundete Ecken 20px;_
+_Hintergrundfarbe #FAFAFA (weiß);_
+_(Scrollbar, benötigt bei Mobilansicht);_
+_Angular Material UI Komponenten_
 
 - Titel
 - Beschreibung
