@@ -6,6 +6,8 @@
 - [Design Handbuch](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Design-Handbuch)
 
 🎖️ [Anforderungen](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Anforderungen)
+- [Fachliche Anforderungen](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Fachliche-Anforderungen)
+- [Event-Storming](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Event%E2%80%90Storming)
 
 ## Weiteres
 
