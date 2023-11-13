@@ -1,5 +1,5 @@
-Hier sind alle Inhalte welche die Anforderungen betrifft dokumentiert
+In diesem Eintrag werden alle Inhalte welche die Anforderungen betreffen dokumentiert
 
-🎖️ [Fachliche Anforderungen](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Fachliche-Anforderungen)
+🎖️ [Fachliche Anforderungen](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Fachliche-Anforderungen) (Hier sind die reinen fachlichen Anforderungen des Projektes dokumentiert)
 
-🚀 [Event-Storming](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Event%E2%80%90Storming)
+🚀 [Event-Storming](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Event%E2%80%90Storming) (Hier werden die Ergebnisse des Event-Storming festgehalten)
