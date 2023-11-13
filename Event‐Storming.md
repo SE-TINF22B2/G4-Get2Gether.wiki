@@ -12,8 +12,18 @@ Im folgenden ist das Ergebnis der Prozesse der Get2Gether Anwendung dargestellt.
 <img width="3184" alt="Big Picture Event Stroming" src="https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/3503e6dd-3570-49b6-9218-bf6a71a189d0">
 
 
-## Nächster Schritt
-Im nächsten Schritt sollen in kleinen Gruppen die verschiedenen Widgets mit samt ihres Prozessflusses erarbeitet und dokumentiert werden (Task #47).
+## Event-Storming der einzelnen Widgets
+### Google-Maps
+![image](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/80057583/06a7e9ea-a411-48e1-8ce3-9e9df0980bf2)
+
+### Fahrgemeinschaft
+![image](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/80057583/434a0870-db48-4891-a269-a78e287148b3)
+
+### Einkaufsliste
+![image](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/80057583/2aa13c22-b1d1-47f8-bfae-c83b2174ea77)
+
+### Ausgabenverteilung
+![image](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/80057583/dc75bc25-2328-4cd4-ab9d-f6df2ca6e66a)
 
 ## Link
 [FigmaJAm - Get2Gether](https://www.figma.com/file/Mvd64Tj4VSbDclPERpq7Ly/Big-Picture-Event-Stroming?type=whiteboard&node-id=0%3A1&t=T1dFdS1lvLqpRuO5-1)
