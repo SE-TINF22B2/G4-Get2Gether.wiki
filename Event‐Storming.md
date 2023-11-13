@@ -1,4 +1,3 @@
-# Event Storming
 Im folgenden sind die Ergebnisse aus unserem Event Storming dokumentiert. Ziel dieses Termin war es ein umfassendes und gemeinsames Verständnis der Prozesse in unserem Projekt auszuformulieren und schriftlich zu dokumentieren. Damit sollen Missverständnisse vermieden und Wissen vermittelt werden. Zu Beginn empfiehlt es sich, wichtige Begriffe zum besseren Verständnis in Vorab nachzuschlagen. Diese sind unter #40 dokumentiert.
 
 Wem der Begriff Event Stroming kein Begriff ist, kann sich unter diesem [Link](https://medium.com/@chatuev/big-picture-event-storming-7a1fe18ffabb) das Thema einlesen.
