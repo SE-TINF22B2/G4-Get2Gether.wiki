@@ -22,7 +22,7 @@ Nach dem Event folgen oft noch die folgenden Aktionen:
 - Die Benutzer sollen in einer Datenbank gespeichert werden. Welche Daten hierfür nötig sind, soll dafür in einem ER-Modell festgehalten werden.
 - Die von den Widgets benötigten Attribute und Datentypen sollen in einem Grunddatenmodell festgehalten werden.
 ### Event
-- ![Use Case Diagram1](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/134512122/34772bb6-4754-4a59-b787-6b57bacd4ece)
+- ![Use Case Diagram1](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/134512122/c09e9e32-b8bc-4a57-8c13-c00acdcc1f39)
 
   - Bevor ein Event oder Link erstellt werden kann, wird überprüft, ob der Benutzer die Befugnisse dazu hat.
   - Beispiel Event erstellen: Der ersteller gibt in der Webapp die Daten für das Event ein (z.B. Name und Beschreibung), daraufhin wird dieses an das Backend weitergegeben. Dort wird das Event überprüft und wenn es keine Fehler gibt (z.B. leeres Feld) angelegt.
