@@ -27,15 +27,12 @@ Widgetbasisdaten | Umfasst alle Daten, die zu den Widgets existieren.
 
 **Begriffe** | **Definition**
 -- | --
-Ausgaben | Widget, in dem Personen angeben können wie viel Geld sie für das Event ausgegeben haben und wer ihnen Geld zurückgeben muss.
-Das Widget kann mehrere Ausgabeneinträge enthalten.
+Ausgaben | Widget, in dem Personen angeben können wie viel Geld sie für das Event ausgegeben haben und wer ihnen Geld zurückgeben muss. Das Widget kann mehrere Ausgabeneinträge enthalten.
 Verteilungsschlüssel | Eine Angabe, die aussagt wie die Ausgabe auf eine bestimmte Personengruppe aufgeteilt werden muss.
 Ausgabeneintrag | Einzelner Eintrag in dem Ausgabenwidget; enthält Beschreibung, Betrag, Verteilungsschlüssel und zugeordneten Person, welche die Ausgabe getätigt hat.
 -- | --
-Einkaufsliste | Widget, in dem Dinge angegeben werden, die noch gekauft/mitgebracht werden müssen. Eine Einkaufsliste kann mehrere Einkaufsaufträge enthalten.
-Die Teilnehmer können zusagen, dass sie die Sache Kaufen/mitbringen (ähnlich einer Checkliste).
-Einkaufsauftrag | Ein Einkaufsauftrag stellt eine Sache dar, die für das Event noch gekauft/mitgebracht werden muss.
-Ein Einkaufsauftrag enthält eine Beschreibung und die Menge, die benötigt wird.
+Einkaufsliste | Widget, in dem Dinge angegeben werden, die noch gekauft/mitgebracht werden müssen. Eine Einkaufsliste kann mehrere Einkaufsaufträge enthalten. Die Teilnehmer können zusagen, dass sie die Sache Kaufen/mitbringen (ähnlich einer Checkliste).
+Einkaufsauftrag | Ein Einkaufsauftrag stellt eine Sache dar, die für das Event noch gekauft/mitgebracht werden muss. Ein Einkaufsauftrag enthält eine Beschreibung und die Menge, die benötigt wird.
 
 </div></b><!--EndFragment-->
 </body>
