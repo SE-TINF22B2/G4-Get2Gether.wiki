@@ -8,6 +8,9 @@ Unternehmungen in der Gruppe werden oft in Chatgruppen organisiert. Ein Organisa
 Nach dem Event folgen oft noch die folgenden Aktionen:
 - Ausgaben anpassen (Personen können hier angeben was sie ausgegeben haben, und die Kosten können ausgeglichen werden)
 - Fotos werden ausgetauscht
+
+All diese Aktivitäten sollen durch eine Web-basierte Anwendung unterstützt werden, die im folgenden näher spezifiziert wird
+
 # Anforderungen aus Anwendersicht
 (hier wird angegeben welcher Teil der fachlichen Ebene durch die Webapp umgesetzt werden soll)
 - Es soll eine Website umgesetzt werden, in der Events erstellt und gespeichert werden können.
