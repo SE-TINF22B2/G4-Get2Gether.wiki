@@ -1,28 +1,29 @@
 Im folgenden sind die Ergebnisse aus unserem Event Storming dokumentiert. Ziel dieses Termin war es ein umfassendes und gemeinsames Verständnis der Prozesse in unserem Projekt auszuformulieren und schriftlich zu dokumentieren. Damit sollen Missverständnisse vermieden und Wissen vermittelt werden. Zu Beginn empfiehlt es sich, wichtige Begriffe zum besseren Verständnis in Vorab nachzuschlagen. Diese sind unter #40 dokumentiert.
 
-Wem der Begriff Event Stroming kein Begriff ist, kann sich unter diesem [Link](https://medium.com/@chatuev/big-picture-event-storming-7a1fe18ffabb) das Thema einlesen.
+Wem der Begriff Event Stroming kein Begriff ist, kann sich unter diesem [Link](https://medium.com/@chatuev/big-picture-event-storming-7a1fe18ffabb) in das Thema einlesen.
 
 ## Sticker
-![image](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/a67909e9-94fe-48e4-aff0-e508842dcc52)
+![image](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/a29733d6-6798-460c-bd87-0fe5d2e8423e)
 
 Die Verwendung von verschiedenfarbigen Stickern verbessert die Übersichtlichkeit und gibt Metainformationen (z.B. "wer kann die Aktion ausführen") im Prozessfluss. Die klare Unterscheidung der Farben verbessert außerdem den Austausch innerhalb des Teams und trägt zur effizienten Arbeitsweise bei.
 
 ## Ergebnis
-Im folgenden ist das Ergebnis der Prozesse der Get2Gether Anwendung dargestellt.
-![image](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/8b5416c3-3f04-4a4c-ba60-8d84e287aa1c)
+Im folgenden ist das Ergebnis der Prozesse der Get2Gether Anwendung dargestellt.  
+![image](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/e1be5606-841e-429b-85c8-3690d97375c7)
 
 ## Event-Storming der einzelnen Widgets
-### Google-Maps
-![image](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/80057583/06a7e9ea-a411-48e1-8ce3-9e9df0980bf2)
+### Karte
+![Event Stroming zu Widget Karte](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/d9052841-4520-4f98-b150-ca05d937d932)
 
 ### Fahrgemeinschaft
-![image](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/80057583/434a0870-db48-4891-a269-a78e287148b3)
+![Event Stroming zu Widget Fahrgemeinschaft](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/4a043cad-99db-4194-bb05-f917763c0c8b)
 
 ### Einkaufsliste
-![image](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/80057583/2aa13c22-b1d1-47f8-bfae-c83b2174ea77)
+![Event Stroming zu Widget Einkaufsliste](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/4290f776-c40f-4a12-bebf-6b30e4117acd)
 
 ### Ausgabenverteilung
-![image](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/80057583/dc75bc25-2328-4cd4-ab9d-f6df2ca6e66a)
+![Event Stroming zu Widget Ausgabenverteilung](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/788fa34f-61b4-4e86-8db8-7aa51e1d2a0c)
+
 
 ## Link
 [FigmaJAm - Get2Gether](https://www.figma.com/file/Mvd64Tj4VSbDclPERpq7Ly/Big-Picture-Event-Stroming?type=whiteboard&node-id=0%3A1&t=T1dFdS1lvLqpRuO5-1)
