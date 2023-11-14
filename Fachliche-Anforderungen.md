@@ -8,7 +8,6 @@ Ein Ausflug mit der Freundesgruppe, wird meist über Chat organisiert und geplan
 * Teilen von Bildern untereinander, die während dem Event entstanden sind
 
 All diese Informationen und Funktionalitäten sollen durch eine Web-basierte Anwendung unterstützt werden, die im folgenden näher spezifiziert werden.
-***
 # Anforderungen aus Anwendersicht
 (Hier wird angegeben welcher Teil der fachlichen Ebene durch die Webapp umgesetzt werden soll)
 - Es soll eine Website umgesetzt werden, in der Events erstellt und gespeichert werden können.
