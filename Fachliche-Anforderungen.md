@@ -1,4 +1,4 @@
-# Fachliche Ebene
+# Einführung
 (hier steht die reine Fachlichkeit - Wie entsteht ein _Event_ (vgl. #40):
 Unternehmungen in der Gruppe werden oft in Chatgruppen organisiert. Ein Organisator gibt dann die Grundlegende Idee und den Ort des Events bekannt und es folgen Terminabstimmung (wenn dieser nicht fest ist) und andere Aktionen. Unter die anderen Aktionen fallen:
 - Kommentare wie das Projekt wahrgenommen wird und Nachfragen
