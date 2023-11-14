@@ -1,6 +1,7 @@
 **Hier sind Begriffe zum Projekt erklärt**
 <html>
 <body>
+<h1> Eventspezifische Begriffe </h1>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-cd41dc46-7fff-6ff4-fe58-1f34b8e87c18"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 **Begriffe** | **Definition**
@@ -19,6 +20,12 @@ Gast | Person, die Get2Gether nutzt ohne eingeloggt zu sein. Wenn er ein Eventli
 Eventdaten | Alle Daten, die zu dem Event existieren.
 Eventbasisdaten | Umfassen die generellen Informationen zu einem Event (Titel, Beschreibung, Zeit und Ort).
 Widgetbasisdaten | Umfasst alle Daten, die zu den Widgets existieren.
+</div></b><!--EndFragment-->
+
+# Widgetspezifische Begriffe
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-cd41dc46-7fff-6ff4-fe58-1f34b8e87c18"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+**Begriffe** | **Definition**
 -- | --
 Ausgaben | Widget, in dem Personen angeben können wie viel Geld sie für das Event ausgegeben haben und wer ihnen Geld zurückgeben muss.
 Das Widget kann mehrere Ausgabeneinträge enthalten.
