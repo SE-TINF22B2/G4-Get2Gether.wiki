@@ -3,14 +3,13 @@ Im folgenden sind die Ergebnisse aus unserem Event Storming dokumentiert. Ziel d
 Wem der Begriff Event Stroming kein Begriff ist, kann sich unter diesem [Link](https://medium.com/@chatuev/big-picture-event-storming-7a1fe18ffabb) das Thema einlesen.
 
 ## Sticker
-![Sticker_Erklärung](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/ab87a0aa-abe8-42b0-9c2d-a470db42ec6c)
+![image](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/a67909e9-94fe-48e4-aff0-e508842dcc52)
 
 Die Verwendung von verschiedenfarbigen Stickern verbessert die Übersichtlichkeit und gibt Metainformationen (z.B. "wer kann die Aktion ausführen") im Prozessfluss. Die klare Unterscheidung der Farben verbessert außerdem den Austausch innerhalb des Teams und trägt zur effizienten Arbeitsweise bei.
 
 ## Ergebnis
 Im folgenden ist das Ergebnis der Prozesse der Get2Gether Anwendung dargestellt.
-<img width="3184" alt="Big Picture Event Stroming" src="https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/3503e6dd-3570-49b6-9218-bf6a71a189d0">
-
+![image](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/8b5416c3-3f04-4a4c-ba60-8d84e287aa1c)
 
 ## Event-Storming der einzelnen Widgets
 ### Google-Maps
