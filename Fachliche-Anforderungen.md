@@ -14,7 +14,7 @@ All diese Aktivitäten sollen durch eine Web-basierte Anwendung unterstützt wer
 # Anforderungen aus Anwendersicht
 (hier wird angegeben welcher Teil der fachlichen Ebene durch die Webapp umgesetzt werden soll)
 - Es soll eine Website umgesetzt werden, in der Events erstellt und gespeichert werden können.
-- Die Website umfasst ein Dashboard, in dem Events angezeigt werden, ein Formular zum Erstellen von Events und Seiten für Registrierung und Login.
+- Die Website umfasst ein Startseite, in dem Events angezeigt werden, ein Formular zum Erstellen von Events und Seiten für Registrierung und Login.
 ### Projektmanagement
 - Anforderungen müssen formuliert werden.
 - Ein Prototyp für das Design der Website muss erstellt werden.
