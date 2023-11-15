@@ -16,10 +16,9 @@ All diese Informationen und Funktionalitäten sollen durch eine Web-basierte Anw
 Außerdem sollen sukzessive neue Widgets (Worterklärung s. #[Glossar](../Glossar)) hinzugefügt werden können.
 
 ### Event
-1. ![Use Case Diagram1](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/134512122/c09e9e32-b8bc-4a57-8c13-c00acdcc1f39)  
-  > - Bevor ein Event oder Link erstellt werden kann, wird überprüft, ob der Benutzer die Befugnisse dazu hat.
-  > - Beispiel Event erstellen: Der Ersteller gibt in der Webapp die Daten für das Event ein (z.B. Name und Beschreibung), daraufhin wird dieses an das Backend weitergegeben. Dort wird das Event überprüft und wenn es keine Fehler gibt (z.B. leeres Feld) angelegt.
-  > - Beispiel Link erstellen: Um das Event mit Freunden teilen zu können, muss der Ersteller einen Link erstellen. Dafür wird eine Anfrage an das Backend geschickt, die den Link zurück gibt.
+1. eventlink
+  > - zu technisch Beispiel Event erstellen: Der Ersteller gibt in der Webapp die Daten für das Event ein (z.B. Name und Beschreibung), daraufhin wird dieses an das Backend weitergegeben. Dort wird das Event überprüft und wenn es keine Fehler gibt (z.B. leeres Feld) angelegt.
+  > - zu technisch Beispiel Link erstellen: Um das Event mit Freunden teilen zu können, muss der Ersteller einen Link erstellen. Dafür wird eine Anfrage an das Backend geschickt, die den Link zurück gibt.
 2.  Als Teilnehmer möchte ich durch den Link des Erstellers in die Webapp geleitet werden und dort zunächst Eventnamen und Eventbeschreibung sehen.
 3.  Events erlauben ein Einbinden von Widgets.
 ### Datenbank
