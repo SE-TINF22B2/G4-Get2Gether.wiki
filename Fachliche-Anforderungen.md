@@ -10,26 +10,27 @@ Ein Ausflug mit der Freundesgruppe, wird meist über Chat organisiert und geplan
 All diese Informationen und Funktionalitäten sollen durch eine Web-basierte Anwendung unterstützt werden, die im folgenden näher spezifiziert werden.
 # Anforderungen aus Anwendersicht
 (Hier wird angegeben welcher Teil der fachlichen Ebene durch die Webapp umgesetzt werden soll)
-- Es soll eine Website umgesetzt werden, in der Events erstellt und gespeichert werden können.
-- Die Website umfasst ein Startseite, in dem Events angezeigt werden, ein Formular zum Erstellen von Events und Seiten für Registrierung und Login.
-### Datenbank
-- Die Daten der Events müssen in einer Datenbank gespeichert werden. Die Attribute und Datentypen müssen dafür definiert werden.
-- Die Benutzer sollen in einer Datenbank gespeichert werden. Welche Daten hierfür nötig sind, soll dafür in einem ER-Modell festgehalten werden.
-- Die von den Widgets benötigten Attribute und Datentypen sollen in einem Grunddatenmodell festgehalten werden.
+### Hauptziel und Zweck
+- Es soll eine Website umgesetzt werden, in der Events erstellt und gespeichert werden können. Der Ersteller gibt alle Informationen zu dem Event ein und kann anschließend Freunde einladen. Durch die Website können alle Teilnehmer das Event einsehen und können sich zum Beispiel mit dem Widget _Einkaufsliste_ (Beschreibung #[Einkaufsliste](#/Fachliche-Anforderungen#einkaufsliste)) aktiv einbringen.
+- Die Website umfasst ein Startseite, in dem Events angezeigt werden, ein Formular zum Erstellen von Events und Seiten für Registrierung und Login. 
+Außerdem sollen sukzessive neue Widgets (Worterklärung s. #[Glossar](../Glossar)) hinzugefügt werden können.
+
 ### Event
 1. ![Use Case Diagram1](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/134512122/c09e9e32-b8bc-4a57-8c13-c00acdcc1f39)  
   > - Bevor ein Event oder Link erstellt werden kann, wird überprüft, ob der Benutzer die Befugnisse dazu hat.
-  > - Beispiel Event erstellen: Der ersteller gibt in der Webapp die Daten für das Event ein (z.B. Name und Beschreibung), daraufhin wird dieses an das Backend weitergegeben. Dort wird das Event überprüft und wenn es keine Fehler gibt (z.B. leeres Feld) angelegt.
+  > - Beispiel Event erstellen: Der Ersteller gibt in der Webapp die Daten für das Event ein (z.B. Name und Beschreibung), daraufhin wird dieses an das Backend weitergegeben. Dort wird das Event überprüft und wenn es keine Fehler gibt (z.B. leeres Feld) angelegt.
   > - Beispiel Link erstellen: Um das Event mit Freunden teilen zu können, muss der Ersteller einen Link erstellen. Dafür wird eine Anfrage an das Backend geschickt, die den Link zurück gibt.
 2.  Als Teilnehmer möchte ich durch den Link des Erstellers in die Webapp geleitet werden und dort zunächst Eventnamen und Eventbeschreibung sehen.
 3.  Events erlauben ein Einbinden von Widgets.
+### Datenbank
+- Die Daten der Events müssen in einer Datenbank gespeichert werden. Damit die Benutzer ihre Events nach dem Einloggen sehen können, muss diese Information gespeichert werden.
+- Die von den Widgets (Worterklärung s. #[Glossar](../Glossar)) benötigten Informationen sollen ebenfalls gespeichert werden.
 ### Login
-- Als Benutzer will ich durch Benutzername und Passwort ein eigenes Konto haben.
-- Nur nach erfolgreichem Einloggen kann auf <<...>> zugegriffen werden.
-- Als Benutzer will ich auf die Events zugreifen können, die ich bereits erstellt habe.
+- Als Benutzer will ich ein eigenes Konto haben, damit ich meine Events nach erneuten einloggen wieder alle sehen kann.
+- Nur nach erfolgreichem Einloggen kann schreibend zugegriffen werden. Das bedeutet, ohne Anmeldung sind zwar die Informationen zu einem geteilten Event sichtbar, jedoch können keine Bearbeitungen durchgeführt werden.
 
-### Widget-Anforderungen
-Hier werden die _Widgets_ (vgl. #40) aufgelistet, die während der Entwicklungszeit der Website hinzugefügt werden. Widgets sind dabei Funktionalitäten, die zusätzlich zu der Grundfunktionalität (Events erstellen und Freunde einladen) bestehen. Die Reihenfolge, in der die Widgets aufgelistet sind, spiegelt auch die Reihenfolge der Umsetzung wieder. Nicht alle Widgets werden realisiert, die ist eine Auflistung, was im Rahmen des Projekts möglich ist.
+### Widget-Anforderungen (Worterklärung s. #[Glossar](../Glossar))
+Hier werden die _Widgets_ (vgl. #40) aufgelistet, die während der Entwicklungszeit der Website hinzugefügt werden. Widgets sind dabei Funktionalitäten, die zusätzlich zu der Grundfunktionalität (Events erstellen und Freunde einladen) bestehen. Die Reihenfolge, in der die Widgets aufgelistet sind, spiegelt auch die Reihenfolge der Umsetzung wieder. Nicht alle Widgets werden realisiert, dies ist eine Auflistung, was im Rahmen des Projekts möglich ist.
 
 #### Einkaufsliste:  
 Es soll eine Einkaufsliste hinzugefügt werden, bei der sich die Teilnehmer des Events eintragen können. 
