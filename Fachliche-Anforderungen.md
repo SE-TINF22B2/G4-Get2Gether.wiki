@@ -12,7 +12,7 @@ All diese Informationen und Funktionalitäten sollen durch eine Web-basierte Anw
 (Hier wird angegeben welcher Teil der fachlichen Ebene durch die Webapp umgesetzt werden soll)
 ### Hauptziel und Zweck
 - Es soll eine Website umgesetzt werden, in der Events erstellt und gespeichert werden können. Der Ersteller gibt alle Informationen zu dem Event (z.B. Beschreibung, Datum und Uhrzeit) ein und kann anschließend Freunde einladen. Durch die Website können alle Teilnehmer das Event einsehen und können sich zum Beispiel mit dem Widget _Einkaufsliste_ (Beschreibung #[Einkaufsliste](#einkaufsliste)) aktiv einbringen.
-- Die Website umfasst ein Startseite, in dem Events angezeigt werden, ein Formular zum Erstellen von Events und Seiten für Registrierung und Login. 
+- Die Website umfasst ein Startseite, in der Events angezeigt, bearbeitet und erstellt werden können. Es besteht die Möglichkeit sich mit seinem Google Account einzuloggen. 
 Außerdem sollen sukzessive neue Widgets (Worterklärung s. #[Glossar](../Glossar)) hinzugefügt werden können.
 
 ### Event
