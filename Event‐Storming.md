@@ -23,14 +23,17 @@ Im folgenden ist das Ergebnis der Prozesse der Get2Gether Anwendung dargestellt.
 
 1. Ein Teilnehmer drückt den "Hinzufügen"-Button und kommt zu einer Maske zum Erstellen eines _Einkaufsauftrag_. Innerhalb der Maske kann eine Beschreibung und eine Menge in Eingabefeldern hinzugefügt werden.
     * a. Sind alle Felder ausgefüllt, lassen sich diese über einen "Speichern"-Button nach einer Sicherheitsabfrage speichern. Darauf wird ein neuer Einkaufsauftag angelegt und der Teilnehmer wird auf die aktuelle Widgetansicht geführt.
-    * b. Solange nicht der Speichern-Button gedrückt wurde, kann jederzeit der Abbrechen-Button in der Maske betätogt werden und man gelangt zur aktuellen Widgetansicht zurück.
+    * b. Solange nicht der "Speichern"-Button gedrückt wurde, kann jederzeit der "Abbrechen"-Button in der Maske betätigt werden und man gelangt zur aktuellen Widgetansicht zurück.
 2. Ein Teilnehnmer drückt den "Bearbeiten"-Button und gelangt in die Maske zum bearbeiten des Einkaufauftrags. Die Beschreibung sowie die Menge können in den Inputfeldern angepasst werden. 
     * a. Die Änderungen werden über den "Speichern"-Button gespeichert und der Teilnehmer wird auf die aktuelle Widgetansicht geführt.
     * b. Der Bearbeitungsvorgang kann jederzeit abgebrocchen werden über den "Abbrechen"-Button, dabei werden alle aktuellen Änderungen verworfen und der Teilnehmer wird auf die aktuelle Widgetansicht geführt.
 3. Ein Teilnehmer drückt den "Löschen"-Button und der _Einkaufsauftrag_ wird nach Bestätigung des Löschvorgangs gelöscht und aus der aktuell angezeigten Liste entfernt.
 ### Ausgabenverteilung
 ![Event Stroming zu Widget Ausgabenverteilung](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/788fa34f-61b4-4e86-8db8-7aa51e1d2a0c)
-
+1. Ein Teilnehmer drückt den "Hinzufügen"-Button und kommt zu einer Maske zum Erstellen eines _Ausgabeneintrags_. Innerhalb der Maske kann eine Beschreibung, ein Betrag und ein Verteilungsschlüssel in Eingabefeldern hinzugefügt werden.
+    * a. Sind alle Felder ausgefüllt, lassen sich diese über einen "Speichern"-Button nach einer Sicherheitsabfrage speichern. Darauf wird ein neuer Ausgabeneintrag angelegt und der Teilnehmer wird auf die aktuelle Widgetansicht geführt.
+    * b. Solange nicht der "Speichern"-Button gedrückt wurde, kann jederzeit der "Abbrechen"-Button in der Maske betätigt werden und man gelangt zur aktuellen Widgetansicht zurück.
+2. Ein Teilnehmer drückt den "Löschen"-Button und der _Ausgabeneintrag_ wird nach Bestätigung des Löschvorgangs gelöscht und aus der aktuell angezeigten Liste entfernt.
 
 ## Link
 [FigmaJAm - Get2Gether](https://www.figma.com/file/Mvd64Tj4VSbDclPERpq7Ly/Big-Picture-Event-Stroming?type=whiteboard&node-id=0%3A1&t=T1dFdS1lvLqpRuO5-1)
