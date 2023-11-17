@@ -15,6 +15,11 @@ Im folgenden ist das Ergebnis der Prozesse der Get2Gether Anwendung dargestellt.
 ### Karte
 ![Event Stroming zu Widget Karte](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/d9052841-4520-4f98-b150-ca05d937d932)
 
+
+1. Ein Teilnehmer drückt den "Standort hinzufügen"-Button und kann in einem Eingabefeld nach einem Standort suchen. Er bekommt mehrere Standortvorschläge angezeigt, aus denen er einen Standort auswählen kann. Wurde ein Standort ausgewählt, so wird dieser in der Standortliste gespeichert und auf der Karte markiert.
+2. Ein Teilnehmer drückt den "Standort löschen"-Button und der Standort wird nach Bestätigung des Löschvorgangs gelöscht. Ebenfalls wird die Markierung auf der Karte gelöscht.
+3. Ein Gast oder Teilnehmer wählt einen Standort aus der Liste aus und die Markierung auf der Karte wird fokussiert.
+
 ### Fahrgemeinschaft
 ![Event Stroming zu Widget Fahrgemeinschaft](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/4a043cad-99db-4194-bb05-f917763c0c8b)
 
@@ -22,6 +27,7 @@ Im folgenden ist das Ergebnis der Prozesse der Get2Gether Anwendung dargestellt.
 2. Der Fahrer eines Autos drückt neben der Ansicht seines Fahrzeug auf ein "entfernen" Icon. Anschließend öffnet sich eine Maske in dieser er noch einmal bestätigen muss, ob er sich wirklich als Fahrer austragen will. Bei Bestätigung wird sein Fahrzeug entfernt, bei Abbruch passiert nichts
 3. Ein Teilnehmer klickt klickt auf ein Icon um sich einem Fahrzeug zuzuteilen. Er wird anschließend automatisch hinzugefügt. Dieses Icon wird nicht angezeigt, wenn kein Platz mehr im Fahrzeug frei ist.
 4. Ein Mitfahrer drückt auf ein Icon neben seinem Eintrag in einem Fahrzeug um sich auszutragen. Anschließend erscheint eine Bestätigungsmaske in dieser er nochmal gefragt wird ob er das Fahrzeug verlassen will. Bei Bestätigung wird er entfernt, bei Abbruch passiert nichts. 
+
 ### Einkaufsliste
 ![Event Stroming zu Widget Einkaufsliste](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/4290f776-c40f-4a12-bebf-6b30e4117acd)
 
