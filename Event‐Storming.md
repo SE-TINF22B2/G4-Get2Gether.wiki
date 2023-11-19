@@ -18,11 +18,11 @@ Ausgehend von "Event wird angezeigt":
 1. Ein Teilnehmer kopiert den Einladungslink und teilt den Link über eine externe App mit Personen, um diese zu dem Event einzuladen. Durch das öffnen des Links, wird der Person das Event als Gast angezeigt (Die Person wird also nicht automatisch Teilnehmer; die Umsetzung der Teilnahme ist noch nicht final).
 1. Ein Gast loggt sich ein und ist damit für das angezeigt Event als Teilnehmer eingetragen.
 1. Ein Teilnehmer drückt "Event verlassen" und ist damit nicht mehr Teil des Events. Informationen zu dem Event können dann nicht mehr eingesehen werden. Dass Ersteller Teilnehmer entfernen können, kann umgesetzt werden, wenn noch Zeit dafür ist.
-1. Ein Teilnehmer drückt "Widget hinzufügen"
+1. Ein Teilnehmer drückt "Widget hinzufügen" und kann daraufhin aus mehreren Möglichkeiten auswählen welches Widget angelegt werden soll. Anschließend wird das ausgewählte Widget erstellt und angezeigt.
 1. Ein Teilnehmer hat ein Widget ausgewählt von den zu dem Event existierenden und dieses wird daraufhin angezeigt.
-  Ein Widget wird angezeigt:
-    1. Ein Teilnehmer drückt "Widget bearbeiten" und kann Änderungen an dem Widget vornehmen. Wie genau diese Änderungen aussehen, wird in den Widget Work-Flows (in den nächsten Abschnitten) erläutert.
-    1. Ein Teilnehmer drückt "Widget löschen" und das Widget existiert damit nicht mehr für das Event.
+Ausgehend von "<Widget> wird angezeigt":
+  1. Ein Teilnehmer drückt "Widget bearbeiten" und kann Änderungen an dem Widget vornehmen. Wie genau diese Änderungen aussehen, wird in den Widget Work-Flows (in den nächsten Abschnitten) erläutert.
+  1. Ein Teilnehmer drückt "Widget löschen" und das Widget existiert damit nicht mehr für das Event.
 
 ## Event-Storming der einzelnen Widgets
 ### Karte
