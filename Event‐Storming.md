@@ -18,8 +18,8 @@ Nachdem sich der Benutzereingeloggt hat:
 1. Ein Ersteller kann die Eventdaten nun durch den "Bestätigen" Button abschließen. Das Event wurde nun abgespeichert und wird angezeigt.
 1. Ein Benutzer drückt auf "Benutzereinstellungen". Nun werden die Benutzereinstellungen angezeigt.
 1. Ein Benutzer hat die Einstellungen geändert und kann nun 
-  * "Abbrechen" gedrückt werden. "Abbrechen" verwirft die Änderungen. 
-  * "Speichern" gedrückt werden. "Speichern" speichert die Benutzereinstellungen.
+    * "Abbrechen" gedrückt werden. "Abbrechen" verwirft die Änderungen. 
+    * "Speichern" gedrückt werden. "Speichern" speichert die Benutzereinstellungen.
 Nach Abschluss der Änderungen werden die Benutzereinstellungen wieder angezeigt.
 
 Ausgehend von "Event wird angezeigt":
