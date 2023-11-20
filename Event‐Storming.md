@@ -20,7 +20,7 @@ Nachdem sich der Benutzereingeloggt hat:
 1. Ein Benutzer hat die Einstellungen geändert und kann nun 
     * "Abbrechen" gedrückt werden. "Abbrechen" verwirft die Änderungen. 
     * "Speichern" gedrückt werden. "Speichern" speichert die Benutzereinstellungen.
-Nach Abschluss der Änderungen werden die Benutzereinstellungen wieder angezeigt.
+1. Nach Abschluss der Änderungen werden die Benutzereinstellungen wieder angezeigt.
 
 Ausgehend von "Event wird angezeigt":
 1. Ein Teilnehmer drückt "Event bearbeiten" und in der Maske können anschließend Eventbasisdaten (vgl. #[Glossar](../Glossar)) eingetragen werden. Abgeschlossen wird der Vorgang durch Speicherung der Änderungen oder das drücken von Abbrechen (so verfallen die Änderungen).
