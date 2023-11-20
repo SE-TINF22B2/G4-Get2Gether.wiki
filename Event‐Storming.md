@@ -12,8 +12,15 @@ Im folgenden ist das Ergebnis der Prozesse der Get2Gether Anwendung dargestellt.
 ![image](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/e1be5606-841e-429b-85c8-3690d97375c7)
 
 Nachdem sich der Benutzereingeloggt hat:
-1.  Ein Benutzer klickt auf ein Event. Nun werden ihm alle Informationen zu dem ausgewählten Event angezeigt.
-1. Ein
+1. Ein Benutzer drückt auf "Ausloggen". Der Benutzer wird nun ausgeloggt.
+1. Ein Benutzer klickt auf ein Event. Nun werden ihm alle Informationen zu dem ausgewählten Event angezeigt. 
+1. Ein Benutzer klickt auf "Event erstellen". Damit wird der Benutzer zum Ersteller. Anschließend öffnet sich eine Eingabemaske, in welche die Eventdaten eingefügt werden.  
+1. Ein Ersteller kann die Eventdaten nun durch den "Bestätigen" Button abschließen. Das Event wurde nun abgespeichert und wird angezeigt.
+1. Ein Benutzer drückt auf "Benutzereinstellungen". Nun werden die Benutzereinstellungen angezeigt.
+1. Ein Benutzer hat die Einstellungen geändert und kann nun 
+> "Abbrechen" gedrückt werden. "Abbrechen" verwirft die Änderungen. 
+> "Speichern" gedrückt werden. "Speichern" speichert die Benutzereinstellungen.
+1. Nach Abschluss der Änderungen werden die Benutzereinstellungen wieder angezeigt.
 
 Ausgehend von "Event wird angezeigt":
 1. Ein Teilnehmer drückt "Event bearbeiten" und in der Maske können anschließend Eventbasisdaten (vgl. #[Glossar](../Glossar)) eingetragen werden. Abgeschlossen wird der Vorgang durch Speicherung der Änderungen oder das drücken von Abbrechen (so verfallen die Änderungen).
