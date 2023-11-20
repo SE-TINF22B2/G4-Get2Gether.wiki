@@ -16,10 +16,10 @@ Nachdem sich der Benutzereingeloggt hat:
 1. Ein Benutzer klickt auf ein Event. Nun werden ihm alle Informationen zu dem ausgewählten Event angezeigt. 
 1. Ein Benutzer klickt auf "Event erstellen". Damit wird der Benutzer zum Ersteller. Anschließend öffnet sich eine Eingabemaske, in welche die Eventdaten eingefügt werden. Ein Ersteller kann die das Erstellen durch den "Bestätigen" Button abschließen. Das Event wurde nun erfolgreich angelegt und wird angezeigt.
 1. Ein Benutzer drückt auf "Benutzereinstellungen". Nun werden die Benutzereinstellungen angezeigt.
-1. Ein Benutzer hat die Einstellungen geändert und kann nun 
+Ein Benutzer hat die Einstellungen geändert und kann nun 
     * "Abbrechen" drücken. "Abbrechen" verwirft die Änderungen. 
     * "Speichern" drücken. "Speichern" speichert die Benutzereinstellungen.
- Nach Abschluss der Änderungen werden die Benutzereinstellungen wieder angezeigt.
+Nach Abschluss der Änderungen werden die Benutzereinstellungen wieder angezeigt.
 
 Ausgehend von "Event wird angezeigt":
 1. Ein Teilnehmer drückt "Event bearbeiten" und in der Maske können anschließend Eventbasisdaten (vgl. #[Glossar](../Glossar)) eingetragen werden. Abgeschlossen wird der Vorgang durch Speicherung der Änderungen oder das drücken von Abbrechen (so verfallen die Änderungen).
