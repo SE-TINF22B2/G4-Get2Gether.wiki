@@ -17,7 +17,7 @@ Nachdem sich der Benutzereingeloggt hat:
 1. Ein Benutzer klickt auf "Event erstellen". Damit wird der Benutzer zum Ersteller. Anschließend öffnet sich eine Eingabemaske, in welche die Eventdaten eingefügt werden. Ein Ersteller kann die das Erstellen durch den "Bestätigen" Button abschließen. Das Event wurde nun erfolgreich angelegt und wird angezeigt.
 1. Ein Benutzer drückt auf "Benutzereinstellungen". Nun werden die Benutzereinstellungen angezeigt, diese können bearbeitet werden und der Benutzer hat zwei Möglichkeiten:
     * "Abbrechen" drücken. "Abbrechen" verwirft die Änderungen. 
-    * "Speichern" drücken. "Speichern" speichert die Benutzereinstellungen.\n
+    * "Speichern" drücken. "Speichern" speichert die Benutzereinstellungen.<br>
 Nach Abschluss der Änderungen werden die Benutzereinstellungen wieder angezeigt.
 
 Ausgehend von "Event wird angezeigt":
