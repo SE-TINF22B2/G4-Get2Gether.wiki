@@ -67,3 +67,5 @@ Ausgehend von "<Widget> wird angezeigt":
 
 ## Link
 [FigmaJAm - Get2Gether](https://www.figma.com/file/Mvd64Tj4VSbDclPERpq7Ly/Big-Picture-Event-Stroming?type=whiteboard&node-id=0%3A1&t=T1dFdS1lvLqpRuO5-1)
+***
+⬅️ Vorheriges Kapitel: [Fachliche Anforderungen](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Fachliche-Anforderungen)
