@@ -21,7 +21,7 @@ Nachdem sich der Benutzereingeloggt hat:
 Nach Abschluss der Änderungen werden die Benutzereinstellungen wieder angezeigt.
 
 Ausgehend von "Event wird angezeigt":
-1. Ein Teilnehmer drückt "Event bearbeiten" und in der Maske können anschließend Eventbasisdaten (vgl. #[Glossar](../Glossar)) eingetragen werden. Abgeschlossen wird der Vorgang durch Speicherung der Änderungen oder das drücken von Abbrechen (so verfallen die Änderungen).
+1. Ein Teilnehmer drückt "Event bearbeiten" und in der Maske können anschließend Eventbasisdaten (vgl. [Glossar](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Glossar)) eingetragen werden. Abgeschlossen wird der Vorgang durch Speicherung der Änderungen oder das drücken von Abbrechen (so verfallen die Änderungen).
 1. Ein Teilnehmer kopiert den Einladungslink und teilt den Link über eine externe App mit Personen, um diese zu dem Event einzuladen. Durch das öffnen des Links, wird der Person das Event als Gast angezeigt (Die Person wird also nicht automatisch Teilnehmer; die Umsetzung der Teilnahme ist noch nicht final).
 1. Ein Gast loggt sich ein und ist damit für das angezeigt Event als Teilnehmer eingetragen.
 1. Ein Teilnehmer drückt "Event verlassen" und ist damit nicht mehr Teil des Events. Informationen zu dem Event können dann nicht mehr eingesehen werden. Dass Ersteller Teilnehmer entfernen können, kann umgesetzt werden, wenn noch Zeit dafür ist.
