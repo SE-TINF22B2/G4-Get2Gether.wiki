@@ -30,7 +30,7 @@ Hier werden die _[Widgets](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Glo
 
 * Einkaufsliste
   > Es soll eine Einkaufsliste hinzugefügt werden, bei der sich die Teilnehmer des Events eintragen können. 
-* Karte (Google Maps)
+* [Karte](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Event%E2%80%90Storming#karte) (Google Maps)
   > Es wird ein Kartenausschnitt der Adresse des Eventortes dargestellt.
 * Abstimmung
   > Hier können Teilnehmer Abstimmungen erstellen. Dies kann zum Beispiel zur Terminfindung verwendet werden. Jede Abstimmung enthält einen Titel, eine Frage und mehrere Antwortmöglichkeiten. Jeder Eventteilnehmer kann die Ergebnisse in (nahezu) Echtzeit einsehen und für jede Antwortmöglichkeit kann mehrfach ausgewählt werden (aber von jeder Person nur einmal).
