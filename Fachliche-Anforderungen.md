@@ -28,16 +28,16 @@ Außerdem sollen sukzessive neue Widgets hinzugefügt werden können.
 ### Widget-Anforderungen
 Hier werden die _[Widgets](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Glossar)_ aufgelistet, die während der Entwicklungszeit der Website hinzugefügt werden. Widgets sind dabei Funktionalitäten, die zusätzlich zu der Grundfunktionalität (Events erstellen und Freunde einladen) bestehen. Die Reihenfolge, in der die Widgets aufgelistet sind, spiegelt auch die Reihenfolge der Umsetzung wieder. Nicht alle Widgets werden realisiert, dies ist eine Auflistung, was im Rahmen des Projekts möglich ist.
 
-* [Einkaufsliste](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Event%E2%80%90Storming#einkaufsliste)
+* Einkaufsliste
   > Es soll eine Einkaufsliste hinzugefügt werden, bei der sich die Teilnehmer des Events eintragen können. 
-* [Karte](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Event%E2%80%90Storming#karte) (Google Maps)
+* Karte (Google Maps)
   > Es wird ein Kartenausschnitt der Adresse des Eventortes dargestellt.
 * Abstimmung
   > Hier können Teilnehmer Abstimmungen erstellen. Dies kann zum Beispiel zur Terminfindung verwendet werden. Jede Abstimmung enthält einen Titel, eine Frage und mehrere Antwortmöglichkeiten. Jeder Eventteilnehmer kann die Ergebnisse in (nahezu) Echtzeit einsehen und für jede Antwortmöglichkeit kann mehrfach ausgewählt werden (aber von jeder Person nur einmal).
-* [Fahrgemeinschaft](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Event%E2%80%90Storming#fahrgemeinschaft)
+* Fahrgemeinschaft
   > Teilnehmer sollen sich als Fahrer und Mitfahrer eintragen können und somit Fahrgemeinschaften bilden.
 Ein Fahrer kann ein Auto erstellen und dabei die Anzahl der Sitzplätze angeben. Entsprechend viele Mitfahrer können sich in dieses Auto eintragen.
-* [Ausgabenverteilung](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Event%E2%80%90Storming#ausgabenverteilung)
+* Ausgabenverteilung
   > Teilnehmer können gezahlte Ausgaben hinzufügen, welche dann auf alle Teilnehmer verteilt werden können (ähnlich Splitwise).
 * Galerie (Google Drive)
   > In diesem Widget können alle Teilnehmer Bilder zum erlebten Event ohne Qualitätsverlust austauschen.
