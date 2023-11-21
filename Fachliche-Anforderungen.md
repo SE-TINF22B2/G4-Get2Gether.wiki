@@ -1,5 +1,5 @@
 # Einführung
-(Hier steht die reine Fachlichkeit - Wie entsteht ein _Event_ (vgl. #[Glossar](../Glossar)):  
+(Hier steht die reine Fachlichkeit - Wie entsteht ein _Event_ (vgl. #40):  
 Ein Ausflug mit der Freundesgruppe, wird meist über Chat organisiert und geplant, jedoch bietet ein Chat nicht alle zur Planung  des Events benötigten Funktionalitäten wie zum Beispiel:
 * Übersicht über die wichtige Informationen zum Event, z.B. Ort, Zeit und Beschreibung
 * Erstellung einer Einkaufsliste -> Was wird noch für ein Event benötigt/muss gekauft werden?
