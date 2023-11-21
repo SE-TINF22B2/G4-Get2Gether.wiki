@@ -8,10 +8,11 @@ Frame: 1440px breit; 1024px hoch
 
 ## Farbe
 * Mainfarbe: benutzerdefiniert
-* Schriftfarbe: #121212 (schwarz) / Mainfarbe (wenn dunkel)
+* Schriftfarbe: #121212 (schwarz)
 * Schriftfarbe auf Main: #121212 (schwarz)(wenn Mainfabre hell) / #FAFAFA (weiß) (wenn Mainfarbe dunkel)
 * Akzentfarbe: benutzerdefiniert
-* Hintergrund-Akzentfarbe: #F0F0F0 (hellgrau)
+* Hintergrund-Akzentfarbe 1: #F0F0F0 (hellgrau)
+* Hintergrund-Akzentfarbe 2: #BBBBBB (mittelgrau)
 
 ***
 
