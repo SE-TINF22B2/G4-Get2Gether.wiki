@@ -52,4 +52,4 @@ Ein Fahrer kann ein Auto erstellen und dabei die Anzahl der Sitzplätze angeben.
 - Sprache Englisch-Deutsch
 
 ***
-   ➡️Nächstes Kapitel: [Event-Storming](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Event%E2%80%90Storming)
+   ➡️ Nächstes Kapitel: [Event-Storming](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Event%E2%80%90Storming)
