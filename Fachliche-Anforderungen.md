@@ -1,5 +1,5 @@
 # Einführung
-(Hier steht die reine Fachlichkeit - Wie entsteht ein _Event_ (vgl. #40):  
+(Hier steht die reine Fachlichkeit - Wie entsteht ein _Event_ (vgl. [Glossar](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Glossar)):  
 Ein Ausflug mit der Freundesgruppe, wird meist über Chat organisiert und geplant, jedoch bietet ein Chat nicht alle zur Planung  des Events benötigten Funktionalitäten wie zum Beispiel:
 * Übersicht über die wichtige Informationen zum Event, z.B. Ort, Zeit und Beschreibung
 * Erstellung einer Einkaufsliste -> Was wird noch für ein Event benötigt/muss gekauft werden?
@@ -7,7 +7,8 @@ Ein Ausflug mit der Freundesgruppe, wird meist über Chat organisiert und geplan
 * Übersicht über Ausgaben, die vor oder während einem Event anfallen und aufgeteilt werden solllen
 * Teilen von Bildern untereinander, die während dem Event entstanden sind
 
-All diese Informationen und Funktionalitäten sollen durch eine Web-basierte Anwendung unterstützt werden, die im folgenden näher spezifiziert werden.
+All diese Informationen und Funktionalitäten sollen durch eine Web-basierte Anwendung unterstützt werden, die im folgenden näher spezifiziert werden. Die zusäztlichen Funktionalitäten wie Einkaufsliste werden als Widgets dargestellt. Dabei handelt es sich im allgemeinen bei Widgets um Funktionalitäten, die zusätzlich zu der Grundfunktionalität (Events erstellen und Freunde einladen) bestehen.
+
 # Anforderungen aus Anwendersicht
 (Hier wird angegeben welcher Teil der fachlichen Ebene durch die Webapp umgesetzt werden soll)
 ### Hauptziel und Zweck
