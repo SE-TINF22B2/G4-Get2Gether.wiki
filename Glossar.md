@@ -40,5 +40,11 @@ Ausgabeneintrag | Einzelner Eintrag in dem Ausgabenwidget; enthält Beschreibung
 -- | --
 Einkaufsliste | Widget, in dem Dinge angegeben werden, die noch gekauft/mitgebracht werden müssen. Eine Einkaufsliste kann mehrere Einkaufsaufträge enthalten. Die Teilnehmer können zusagen, dass sie die Sache Kaufen/mitbringen (ähnlich einer Checkliste).
 Einkaufsauftrag | Ein Einkaufsauftrag stellt eine Sache dar, die für das Event noch gekauft/mitgebracht werden muss. Ein Einkaufsauftrag enthält eine Beschreibung und die Menge, die benötigt wird.
+-- | --
+Standort | ist die Adresse welche neben der Karte angezeigt wird.
+Markierung | Eine Markierung ist eine Stecknadel auf der Karte.
+-- | --
+Mitfahrer | Person, die sich in einem Auto als Mitfahrer eintragen kann.
+Fahrer | Person, die ein Fahrer einesa Autos ist und eine bestimmte menge an Personen mitnehmen kann.
 
 📱 [Mockups](https://github.com/SE-TINF22B2/G5-DuoGradus/wiki/Mockups)
