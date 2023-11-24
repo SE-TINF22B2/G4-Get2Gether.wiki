@@ -33,6 +33,17 @@ Ausgehend von "<Widget> wird angezeigt":
 1. 
 
 ## Event-Storming der einzelnen Widgets
+### Einkaufsliste
+![Event Stroming zu Widget Einkaufsliste](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/4290f776-c40f-4a12-bebf-6b30e4117acd)
+
+1. Ein Teilnehmer drückt den "Hinzufügen"-Button und kommt zu einer Maske zum Erstellen eines _Einkaufsauftrag_. Innerhalb der Maske kann eine Beschreibung und eine Menge in Eingabefeldern hinzugefügt werden.
+    * a. Sind alle Felder ausgefüllt, lassen sich diese über einen "Speichern"-Button nach einer Sicherheitsabfrage speichern. Darauf wird ein neuer Einkaufsauftag angelegt und der Teilnehmer wird auf die aktuelle Widgetansicht geführt.
+    * b. Solange nicht der "Speichern"-Button gedrückt wurde, kann jederzeit der "Abbrechen"-Button in der Maske betätigt werden und man gelangt zur aktuellen Widgetansicht zurück.
+2. Ein Teilnehnmer drückt den "Bearbeiten"-Button und gelangt in die Maske zum bearbeiten des Einkaufauftrags. Die Beschreibung sowie die Menge können in den Inputfeldern angepasst werden. 
+    * a. Die Änderungen werden über den "Speichern"-Button gespeichert und der Teilnehmer wird auf die aktuelle Widgetansicht geführt.
+    * b. Der Bearbeitungsvorgang kann jederzeit abgebrocchen werden über den "Abbrechen"-Button, dabei werden alle aktuellen Änderungen verworfen und der Teilnehmer wird auf die aktuelle Widgetansicht geführt.
+3. Ein Teilnehmer drückt den "Löschen"-Button und der _Einkaufsauftrag_ wird nach Bestätigung des Löschvorgangs gelöscht und aus der aktuell angezeigten Liste entfernt.
+
 ### Karte
 ![Event Stroming zu Widget Karte](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/d9052841-4520-4f98-b150-ca05d937d932)
 
@@ -49,16 +60,6 @@ Ausgehend von "<Widget> wird angezeigt":
 3. Ein Teilnehmer klickt klickt auf ein Icon um sich einem Fahrzeug zuzuteilen. Er wird anschließend automatisch hinzugefügt. Dieses Icon wird nicht angezeigt, wenn kein Platz mehr im Fahrzeug frei ist.
 4. Ein Mitfahrer drückt auf ein Icon neben seinem Eintrag in einem Fahrzeug um sich auszutragen. Anschließend erscheint eine Bestätigungsmaske in dieser er nochmal gefragt wird ob er das Fahrzeug verlassen will. Bei Bestätigung wird er entfernt, bei Abbruch passiert nichts. 
 
-### Einkaufsliste
-![Event Stroming zu Widget Einkaufsliste](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/4290f776-c40f-4a12-bebf-6b30e4117acd)
-
-1. Ein Teilnehmer drückt den "Hinzufügen"-Button und kommt zu einer Maske zum Erstellen eines _Einkaufsauftrag_. Innerhalb der Maske kann eine Beschreibung und eine Menge in Eingabefeldern hinzugefügt werden.
-    * a. Sind alle Felder ausgefüllt, lassen sich diese über einen "Speichern"-Button nach einer Sicherheitsabfrage speichern. Darauf wird ein neuer Einkaufsauftag angelegt und der Teilnehmer wird auf die aktuelle Widgetansicht geführt.
-    * b. Solange nicht der "Speichern"-Button gedrückt wurde, kann jederzeit der "Abbrechen"-Button in der Maske betätigt werden und man gelangt zur aktuellen Widgetansicht zurück.
-2. Ein Teilnehnmer drückt den "Bearbeiten"-Button und gelangt in die Maske zum bearbeiten des Einkaufauftrags. Die Beschreibung sowie die Menge können in den Inputfeldern angepasst werden. 
-    * a. Die Änderungen werden über den "Speichern"-Button gespeichert und der Teilnehmer wird auf die aktuelle Widgetansicht geführt.
-    * b. Der Bearbeitungsvorgang kann jederzeit abgebrocchen werden über den "Abbrechen"-Button, dabei werden alle aktuellen Änderungen verworfen und der Teilnehmer wird auf die aktuelle Widgetansicht geführt.
-3. Ein Teilnehmer drückt den "Löschen"-Button und der _Einkaufsauftrag_ wird nach Bestätigung des Löschvorgangs gelöscht und aus der aktuell angezeigten Liste entfernt.
 ### Ausgabenverteilung
 ![Event Stroming zu Widget Ausgabenverteilung](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/111427942/788fa34f-61b4-4e86-8db8-7aa51e1d2a0c)
 1. Ein Teilnehmer drückt den "Hinzufügen"-Button und kommt zu einer Maske zum Erstellen eines _Ausgabeneintrags_. Innerhalb der Maske kann eine Beschreibung, ein Betrag und ein Verteilungsschlüssel in Eingabefeldern hinzugefügt werden.
