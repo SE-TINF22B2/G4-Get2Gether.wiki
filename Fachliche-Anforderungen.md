@@ -17,19 +17,20 @@ All diese Informationen und Funktionalitäten sollen durch eine Web-basierte Anw
 Außerdem sollen sukzessive neue Widgets hinzugefügt werden können.
 
 ### Event
-1.  Als Ersteller kann ich nach dem Erstellen eines Events den Link zum Event kopieren und an meine Freunde weitergeben.
-2.  Als Teilnehmer möchte ich durch den Link des Erstellers in die Webapp geleitet werden und dort zunächst Eventnamen und Eventbeschreibung sehen.
-3.  Das Event lässt sich durch Widgets erweitern.
+1. Als Ersteller kann ich die Ideen, die ich für ein Event habe in die Website eingeben, also ein Event in der Website erstellen. Ich kann alle Daten und Fakten zu dem Event hinterlegen und so mein Event organisieren. Das Event kann jederzeit bearbeitet werden.
+3. Das Event lässt sich durch Widgets erweitern. Aus den möglichen Widgets kann das Benötigte ausgewählt werden und anschließend nach Bedarf genutzt werden.
+1. Als Ersteller kann ich nach dem Erstellen eines Events den Link zum Event kopieren und an meine Freunde weitergeben.
+2. Als Teilnehmer möchte ich durch den Link des Erstellers in die Webapp geleitet werden und dort das Event sehen.
 
 ### Login
 - Als Benutzer will ich ein eigenes Konto haben, damit ich meine Events nach erneuten einloggen wieder alle sehen kann.
-- Nur nach erfolgreichem Einloggen kann das Event nicht nur gesehem sondern auch bearbeitet werden. Das bedeutet, ohne Anmeldung sind zwar die Informationen zu einem geteilten Event sichtbar, jedoch können keine Bearbeitungen durchgeführt werden.
+- Nur nach erfolgreichem Einloggen kann das Event nicht nur gesehen, sondern auch bearbeitet werden. Das bedeutet, ohne Anmeldung sind zwar die Informationen zu einem geteilten Event sichtbar, jedoch können keine Bearbeitungen durchgeführt werden.
 
 ### Widget-Anforderungen
 Hier werden die _[Widgets](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Glossar)_ aufgelistet, die während der Entwicklungszeit der Website hinzugefügt werden. Widgets sind dabei Funktionalitäten, die zusätzlich zu der Grundfunktionalität (Events erstellen und Freunde einladen) bestehen. Die Reihenfolge, in der die Widgets aufgelistet sind, spiegelt auch die Reihenfolge der Umsetzung wieder. Nicht alle Widgets werden realisiert, dies ist eine Auflistung, was im Rahmen des Projekts möglich ist.
 
 * Einkaufsliste
-  > Es soll eine Einkaufsliste hinzugefügt werden, bei der sich die Teilnehmer des Events eintragen können. 
+  > Es soll eine Einkaufsliste hinzugefügt werden, bei der sich die Teilnehmer des Events eintragen können. Man kann angeben was gekauft wird/werden muss und wie viel davon für das Event benötigt wird.
 * Karte (Google Maps)
   > Es wird ein Kartenausschnitt der Adresse des Eventortes dargestellt.
 * Abstimmung
