@@ -17,10 +17,10 @@ All diese Informationen und Funktionalitäten sollen durch eine Web-basierte Anw
 Außerdem sollen sukzessive neue Widgets hinzugefügt werden können.
 
 ### Event
-1. Als Ersteller kann ich die Ideen, die ich für ein Event habe in die Website eingeben, also ein Event in der Website erstellen. Ich kann alle Daten und Fakten zu dem Event hinterlegen und so mein Event organisieren. Das Event kann jederzeit bearbeitet werden.
-3. Das Event lässt sich durch Widgets erweitern. Aus den möglichen Widgets kann das Benötigte ausgewählt werden und anschließend nach Bedarf genutzt werden.
-1. Als Ersteller kann ich nach dem Erstellen eines Events den Link zum Event kopieren und an meine Freunde weitergeben.
-2. Als Teilnehmer möchte ich durch den Link des Erstellers in die Webapp geleitet werden und dort das Event sehen.
+- Als Ersteller kann ich die Ideen, die ich für ein Event habe in die Website eingeben, also ein Event in der Website erstellen. Ich kann alle Daten und Fakten zu dem Event hinterlegen und so mein Event organisieren. Das Event kann jederzeit bearbeitet werden.
+- Das Event lässt sich durch Widgets erweitern. Aus den möglichen Widgets kann das Benötigte ausgewählt werden und anschließend nach Bedarf genutzt werden.
+- Als Ersteller kann ich nach dem Erstellen eines Events den Link zum Event kopieren und an meine Freunde weitergeben.
+- Als Teilnehmer möchte ich durch den Link des Erstellers in die Webapp geleitet werden und dort das Event sehen.
 
 ### Login
 - Als Benutzer will ich ein eigenes Konto haben, damit ich meine Events nach erneuten einloggen wieder alle sehen kann.
@@ -33,13 +33,13 @@ Hier werden die _[Widgets](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Glo
   > Es soll eine Einkaufsliste hinzugefügt werden, bei der sich die Teilnehmer des Events eintragen können. Man kann angeben was gekauft wird/werden muss und wie viel davon für das Event benötigt wird.
 * Karte (Google Maps)
   > Es wird ein Kartenausschnitt der Adresse des Eventortes dargestellt.
-* Abstimmung
-  > Hier können Teilnehmer Abstimmungen erstellen. Dies kann zum Beispiel zur Terminfindung verwendet werden. Jede Abstimmung enthält einen Titel, eine Frage und mehrere Antwortmöglichkeiten. Jeder Eventteilnehmer kann die Ergebnisse in (nahezu) Echtzeit einsehen und für jede Antwortmöglichkeit kann mehrfach ausgewählt werden (aber von jeder Person nur einmal).
 * Fahrgemeinschaft
   > Teilnehmer sollen sich als Fahrer und Mitfahrer eintragen können und somit Fahrgemeinschaften bilden.
 Ein Fahrer kann ein Auto erstellen und dabei die Anzahl der Sitzplätze angeben. Entsprechend viele Mitfahrer können sich in dieses Auto eintragen.
 * Ausgabenverteilung
   > Teilnehmer können gezahlte Ausgaben hinzufügen, welche dann auf alle Teilnehmer verteilt werden können (ähnlich Splitwise).
+* Abstimmung
+  > Hier können Teilnehmer Abstimmungen erstellen. Dies kann zum Beispiel zur Terminfindung verwendet werden. Jede Abstimmung enthält einen Titel, eine Frage und mehrere Antwortmöglichkeiten. Jeder Eventteilnehmer kann die Ergebnisse in (nahezu) Echtzeit einsehen und für jede Antwortmöglichkeit kann mehrfach ausgewählt werden (aber von jeder Person nur einmal).
 * Galerie (Google Drive)
   > In diesem Widget können alle Teilnehmer Bilder zum erlebten Event ohne Qualitätsverlust austauschen.
 * Wetter (OpenWeatherMap)
@@ -52,5 +52,7 @@ Ein Fahrer kann ein Auto erstellen und dabei die Anzahl der Sitzplätze angeben.
 - Dark Mode
 - Sprache Englisch-Deutsch
 
+### nicht Funktionale Anforderungen
+- 
 ***
    ➡️ Nächstes Kapitel: [Event-Storming](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Event%E2%80%90Storming)
