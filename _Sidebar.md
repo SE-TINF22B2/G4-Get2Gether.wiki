@@ -14,3 +14,6 @@
 🎨 [Design](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Design)
 
 📑 [Glossar](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Glossar)
+
+🛠️ [Technische Dokumentation](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Technische-Dokumentation)
+- [Login und Authorization](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Login-und-Authorization)
