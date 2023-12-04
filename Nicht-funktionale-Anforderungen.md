@@ -8,3 +8,5 @@
   - Die Accounts der Nutzer sollen so sicher wie möglich vor Diebstahl des Accounts sein.
   - Die Anwendung soll das nur die vorhergesehenen Prozesse ermöglichen und die Funktionalität soll so weit wie möglich im Backend umgesetzt sein.
   - Alle externen Schnittstellen sollen ohne zu großen Aufwand austauschbar sein, um die Abhängigkeit von den jeweiligen Systemen zu verringern.
+
+➡️ Nächstes Kapitel: [Event-Storming](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Event%E2%80%90Storming)
