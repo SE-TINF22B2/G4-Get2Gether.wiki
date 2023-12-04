@@ -52,4 +52,4 @@ Ein Fahrer kann ein Auto erstellen und dabei die Anzahl der Sitzplätze angeben.
 - Dark Mode
 - Sprache Englisch-Deutsch
 ***
-   ➡️ Nächstes Kapitel: [Nicht funktionale Anfordderungen](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Nicht-funktionale-Anforderungen)
+   ➡️ Nächstes Kapitel: [Nicht funktionale Anforderungen](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Nicht-funktionale-Anforderungen)
