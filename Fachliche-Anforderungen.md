@@ -52,5 +52,9 @@ Ein Fahrer kann ein Auto erstellen und dabei die Anzahl der Sitzplätze angeben.
 - Gruppen erstellen und einladen
 - Dark Mode
 - Sprache Englisch-Deutsch
+
+### Detailliertere Beschreibung der Anforderungen
+Falls eine detailliertere Beschreibung der Anforderungen benötigt wird, können Sie diese in der Unterseite [Event-Storming](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Event‐Storming) einsehen. Hier sind die einzelnen Funktionalitäten in Diagrammen und auch in Textform genauer beschrieben.
+
 ***
    ➡️ Nächstes Kapitel: [Nicht funktionale Anforderungen](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Nicht-funktionale-Anforderungen)
