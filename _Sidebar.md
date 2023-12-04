@@ -9,6 +9,7 @@
 - [Fachliche Anforderungen](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Fachliche-Anforderungen)
 - [Nicht funktionale Anforderungen](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Nicht-funktionale-Anforderungen) (Hier sind die nicht funktionalen Anforderungen dokumentiert)
 - [Event-Storming](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Event%E2%80%90Storming)
+- [Komponentendiagramm](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Komponentendiagram)
 
 ## Weiteres
 
