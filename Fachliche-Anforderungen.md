@@ -31,14 +31,14 @@ Außerdem sollen sukzessive neue Widgets hinzugefügt werden können.
 Hier werden die _[Widgets](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Glossar)_ aufgelistet, die während der Entwicklungszeit der Website hinzugefügt werden. Widgets sind dabei Funktionalitäten, die zusätzlich zu der Grundfunktionalität (Events erstellen und Freunde einladen) bestehen. Die Reihenfolge, in der die Widgets aufgelistet sind, spiegelt auch die Reihenfolge der Umsetzung wieder. Nicht alle Widgets werden realisiert, dies ist eine Auflistung, was im Rahmen des Projekts möglich ist.
 
 * Einkaufsliste
-  > Es soll eine Einkaufsliste hinzugefügt werden, bei der sich die Teilnehmer des Events eintragen können. Man kann angeben was gekauft wird/werden muss und wie viel davon für das Event benötigt wird.
+  > Es soll eine Einkaufsliste hinzugefügt werden, bei der sich die Teilnehmer des Events eintragen können. Man kann angeben welche Artikel mit welcher Stückzahl gekauft werden müssen. Als Käufer kann man sich dann eintragen. Somit sieht jeder Teilnehmer, dass ein Artikel bereits gekauft wurde.
 * Karte (Google Maps)
-  > Es wird ein Kartenausschnitt der Adresse des Eventortes dargestellt.
+  > Es wird ein Kartenausschnitt mit verschiedenen Standorten angezeigt. Ein Beispielstand wäre der Eventstandort. Benutzer können aber auch eigene Standorte hinzufügen, welche zum Beispiel für das Bilden einer Fahrgemeinschaft genutzt werden können.
 * Fahrgemeinschaft
   > Teilnehmer sollen sich als Fahrer und Mitfahrer eintragen können und somit Fahrgemeinschaften bilden.
-Ein Fahrer kann ein Auto erstellen und dabei die Anzahl der Sitzplätze angeben. Entsprechend viele Mitfahrer können sich in dieses Auto eintragen.
+Ein Fahrer kann ein Auto erstellen und dabei die Anzahl der Sitzplätze angeben. Entsprechend viele Mitfahrer können sich in dieses Auto eintragen. In Kombination mit der Karte kann der Fahrer ansehen, wo er die Teilnehmer abholen muss.
 * Ausgabenverteilung
-  > Teilnehmer können gezahlte Ausgaben hinzufügen, welche dann auf alle Teilnehmer verteilt werden können (ähnlich Splitwise).
+  > Teilnehmer können gezahlte Ausgaben hinzufügen, welche dann auf alle Teilnehmer verteilt werden können. Dabei kann er auswählen, wie die Ausgaben zu verteilen sind. Jeder Teilnehmer kann sehen, wem er Geld schuldet und von wem er noch Geld erhält.
 * Abstimmung
   > Hier können Teilnehmer Abstimmungen erstellen. Dies kann zum Beispiel zur Terminfindung verwendet werden. Jede Abstimmung enthält einen Titel, eine Frage und mehrere Antwortmöglichkeiten. Jeder Eventteilnehmer kann die Ergebnisse in (nahezu) Echtzeit einsehen und für jede Antwortmöglichkeit kann mehrfach ausgewählt werden (aber von jeder Person nur einmal).
 * Galerie (Google Drive)
