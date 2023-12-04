@@ -38,7 +38,7 @@ Hier werden die _[Widgets](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Glo
   > Teilnehmer sollen sich als Fahrer und Mitfahrer eintragen können und somit Fahrgemeinschaften bilden.
 Ein Fahrer kann ein Auto erstellen und dabei die Anzahl der Sitzplätze angeben. Entsprechend viele Mitfahrer können sich in dieses Auto eintragen. In Kombination mit der Karte kann der Fahrer ansehen, wo er die Teilnehmer abholen muss.
 * Ausgabenverteilung
-  > Teilnehmer können gezahlte Ausgaben hinzufügen, welche dann auf alle Teilnehmer verteilt werden können. Dabei kann er auswählen, wie die Ausgaben zu verteilen sind. Jeder Teilnehmer kann sehen, wem er Geld schuldet und von wem er noch Geld erhält.
+  > Teilnehmer können gezahlte Ausgaben als Ausgabeneintrag hinzufügen. Alle Ausgaben können auf ausgewählte oder alle Teilnehmer verteilt werden. Diese Information wird in dem jeweiligen Ausgabeneintrag hinterlegt. Jeder Teilnehmer kann sehen, wem er Geld schuldet und von wem er noch Geld erhält.
 * Abstimmung
   > Hier können Teilnehmer Abstimmungen erstellen. Dies kann zum Beispiel zur Terminfindung verwendet werden. Jede Abstimmung enthält einen Titel, eine Frage und mehrere Antwortmöglichkeiten. Jeder Eventteilnehmer kann die Ergebnisse in (nahezu) Echtzeit einsehen und für jede Antwortmöglichkeit kann mehrfach ausgewählt werden (aber von jeder Person nur einmal).
 * Galerie (Google Drive)
