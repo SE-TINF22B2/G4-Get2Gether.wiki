@@ -1,19 +1,19 @@
 # Einführung
 (Hier steht die reine Fachlichkeit - Wie entsteht ein _Event_ (vgl. [Glossar](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Glossar)):  
 Ein Ausflug mit der Freundesgruppe, wird meist über Chat organisiert und geplant, jedoch bietet ein Chat nicht alle zur Planung  des Events benötigten Funktionalitäten wie zum Beispiel:
-* Übersicht über die wichtige Informationen zum Event, z.B. Ort, Zeit und Beschreibung
+* Übersicht über die wichtigen Informationen zum Event, z.B. Ort, Zeit und Beschreibung
 * Erstellung einer Einkaufsliste -> Was wird noch für ein Event benötigt/muss gekauft werden?
 * Fahrgemeinschaften zum Eventort planen (wenn nötig)
-* Übersicht über Ausgaben, die vor oder während einem Event anfallen und aufgeteilt werden solllen
-* Teilen von Bildern untereinander, die während dem Event entstanden sind
+* Übersicht über Ausgaben, die vor oder während einem Event anfallen und aufgeteilt werden sollen.
+* Teilen von Bildern untereinander, die während dem Event entstanden sind.
 
-All diese Informationen und Funktionalitäten sollen durch eine Web-basierte Anwendung unterstützt werden, die im folgenden näher spezifiziert werden. Die zusäztlichen Funktionalitäten wie Einkaufsliste werden als Widgets dargestellt. Dabei handelt es sich im allgemeinen bei _[Widgets](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Glossar)_ um Funktionalitäten, die zusätzlich zu der Grundfunktionalität (Events erstellen und Freunde einladen) bestehen.
+All diese Informationen und Funktionalitäten sollen durch eine Web-basierte Anwendung unterstützt werden, die im Folgenden näher spezifiziert werden. Die zusätzlichen Funktionalitäten wie Einkaufsliste werden als Widgets dargestellt. Dabei handelt es sich im Allgemeinen bei _[Widgets](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Glossar)_ um Funktionalitäten, die zusätzlich zu der Grundfunktionalität (Events erstellen und Freunde einladen) bestehen.
 
 # Anforderungen aus Anwendersicht
 (Hier wird angegeben welcher Teil der fachlichen Ebene durch die Webapp umgesetzt werden soll)
 ### Hauptziel und Zweck
 - Es soll eine Website umgesetzt werden, in der Events erstellt und gespeichert werden können. Der Ersteller gibt alle Informationen zu dem Event (z.B. Beschreibung, Datum und Uhrzeit) ein und kann anschließend Freunde einladen. Durch die Website können alle Teilnehmer das Event einsehen und können sich zum Beispiel mit dem Widget _[Einkaufsliste](#einkaufsliste)_ aktiv einbringen.
-- Die Website umfasst ein Startseite, in der Events angezeigt, bearbeitet und erstellt werden können. Es besteht die Möglichkeit sich mit seinem Google Account einzuloggen. 
+- Die Website umfasst eine Startseite, in der Events angezeigt, bearbeitet und erstellt werden können. Es besteht die Möglichkeit sich mit seinem Google Account einzuloggen. 
 Außerdem sollen sukzessive neue Widgets hinzugefügt werden können.
 
 ### Event
@@ -24,11 +24,11 @@ Außerdem sollen sukzessive neue Widgets hinzugefügt werden können.
 
 ### Login
 - Als Benutzer will ich ein eigenes Konto haben, damit ich meine Events nach erneuten einloggen wieder alle sehen kann.
-- Als Benutzer will ich mich mit meinem Google Konto anmelden können um nicht ein extra Konto mit E-Mail und Passwort anlegen zu müssen
+- Als Benutzer will ich mich mit meinem Google-Konto anmelden können um nicht ein extra Konto mit E-Mail und Passwort anlegen zu müssen
 - Nur nach erfolgreichem Einloggen kann das Event nicht nur gesehen, sondern auch bearbeitet werden. Das bedeutet, ohne Anmeldung sind zwar die Informationen zu einem geteilten Event sichtbar, jedoch können keine Bearbeitungen durchgeführt werden.
 
 ### Widget-Anforderungen
-Hier werden die _[Widgets](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Glossar)_ aufgelistet, die während der Entwicklungszeit der Website hinzugefügt werden. Widgets sind dabei Funktionalitäten, die zusätzlich zu der Grundfunktionalität (Events erstellen und Freunde einladen) bestehen. Die Reihenfolge, in der die Widgets aufgelistet sind, spiegelt auch die Reihenfolge der Umsetzung wieder. Nicht alle Widgets werden realisiert, dies ist eine Auflistung, was im Rahmen des Projekts möglich ist.
+Hier werden die _[Widgets](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Glossar)_ aufgelistet, die während der Entwicklungszeit der Website hinzugefügt werden. Widgets sind dabei Funktionalitäten, die zusätzlich zu der Grundfunktionalität (Events erstellen und Freunde einladen) bestehen. Die Reihenfolge, in der die Widgets aufgelistet sind, spiegelt auch die Reihenfolge der Umsetzung wider. Nicht alle Widgets werden realisiert, dies ist eine Auflistung, was im Rahmen des Projekts möglich ist.
 
 * Einkaufsliste
   > Es soll eine Einkaufsliste hinzugefügt werden, bei der sich die Teilnehmer des Events eintragen können. Man kann angeben welche Artikel mit welcher Stückzahl gekauft werden müssen. Als Käufer kann man sich dann eintragen. Somit sieht jeder Teilnehmer, dass ein Artikel bereits gekauft wurde.
