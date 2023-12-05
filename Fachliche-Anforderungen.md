@@ -24,7 +24,7 @@ Außerdem sollen sukzessive neue Widgets hinzugefügt werden können.
 
 ### Login
 - Als Benutzer will ich ein eigenes Konto haben, damit ich meine Events nach erneuten einloggen wieder alle sehen kann.
-- Als Benutzer will ich mich mit meinem Google-Konto anmelden können um nicht ein extra Konto mit E-Mail und Passwort anlegen zu müssen
+- Als Benutzer will ich mich mit meinem Google-Konto anmelden können um nicht ein extra Konto mit E-Mail und Passwort anlegen zu müssen.
 - Nur nach erfolgreichem Einloggen kann das Event nicht nur gesehen, sondern auch bearbeitet werden. Das bedeutet, ohne Anmeldung sind zwar die Informationen zu einem geteilten Event sichtbar, jedoch können keine Bearbeitungen durchgeführt werden.
 
 ### Widget-Anforderungen
