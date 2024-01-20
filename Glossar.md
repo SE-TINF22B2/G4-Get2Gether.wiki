@@ -27,9 +27,10 @@ Fremder | Eine Person, die weder einen validen noch einen invaliden Cookie hat. 
 Produktseite | Eine statische (vom Backend bereitgestellte) Seite, die das Produkt Get2Gether präsentiert. Neue Nutzer gelangen bei Aufruf unserer Adresse hier hin.
 Fehlerseite | Eine statische (vom Backend bereitgestellte) Seite, die dem Nutzer eine Fehlernachricht anzeigt.
 Anmeldeseite | Eine Seite, die ein Anmelde-Button anzeigt.
-Einstellungsseite| Auf dieser Seite können Profileinstellungen vorgenommen werden.
 Hauptseite | Nach dem Login wird der Nutzer auf diese Seite weitergeleitet. Dort können alle Aktionen durchgeführt werden.
 Eventseite | Auf dieser Seite können die Eventdaten eingesehen werden.
+Einstellungsmaske| In dieser Maske können Profileinstellungen vorgenommen werden.
+Eventerstellenmaske | In dieser Maske können Eventdaten angegeben und Events erstellt werden.
 
 # Widgetspezifische Begriffe
 
