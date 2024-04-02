@@ -2,6 +2,7 @@
 
 Beim Frontend hat sich das Team auf das Framework Angular festgelegt. Diese Entscheidung wurde aus Folgenden Gründen getroffen:
 
+* Alle Teammitglieder haben grundlegende bis fortgeschrittene Java Kenntnisse
 * Einige Teammitglieder haben bereits weitergehende Erfahrungen mit Angular
 * Bietet angenehme Komponentenarchitektur
 * Es gibt ausgereifte Komponentenbibliotheken
