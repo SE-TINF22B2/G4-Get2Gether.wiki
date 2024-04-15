@@ -5,7 +5,7 @@
 ![Frontend Komponentendiagramm](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/29163322/2121a1b0-9e9b-4993-b852-17366e78d5ed)
 
 ## Backend
-![Backend Komponentendiagramm](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/29163322/15549d09-171b-49e8-bf91-0e23df2764db)
+![Backend Komponentendiagramm](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/29163322/e04a577d-0d32-49fb-a1a1-6902bd6f9576)
 
 ## Archiv
 <details>
