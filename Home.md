@@ -13,6 +13,8 @@
 - [Event-Storming](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Event%E2%80%90Storming)
 - [Komponentendiagramm](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Komponentendiagram)
 
+⌚ [Sprintplanung](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Zeitplanung)
+
 ## Weiteres
 
 🎨 [Design](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Design)
