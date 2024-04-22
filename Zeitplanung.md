@@ -6,8 +6,8 @@ Für das weitere Vorgehen wurde Folgender Meilensteinplan erstellt:
 
 Für die Sprintplanung wurden die geschätzten Aufwände der Storys addiert und durch die Anzahl verfügbarer Wochen bis zum geplanten Implementierungsende geteilt. Ein Puffer ist bereits in die Schätzung mit eingeflossen.
 
-Gesamtaufwand(Schätzung 17.04): 120h  
+Gesamtaufwand(Schätzung 23.04): 164h  
 Wochen(Start am 24.04): 6  
-Aufwand pro Woche: 20h  
+Aufwand pro Woche: 28h  
 
-Da eine vollständige Planung mit Abhängigkeiten in Github schwer umsetzbar ist, wurde ein anderer Ansatz gewählt. Vor jedem Sprint werden Arbeitspakete verteilt. Diese sollen summiert einen Aufwand von etwa 20 Stunden ergeben. Die agile Planung von Sprints hat sich im bisherigen Projektverlauf als sehr effizient erwiesen.
+Da eine vollständige Planung mit Abhängigkeiten in Github schwer umsetzbar ist, wurde ein anderer Ansatz gewählt. Vor jedem Sprint werden Arbeitspakete verteilt. Diese sollen summiert einen Aufwand von etwa 28 Stunden ergeben. Die agile Planung von Sprints hat sich im bisherigen Projektverlauf als sehr effizient erwiesen.
