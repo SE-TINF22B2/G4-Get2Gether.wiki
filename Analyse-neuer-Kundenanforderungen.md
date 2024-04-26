@@ -21,7 +21,7 @@ Architektonisch stellt dieses Feature keine größere Herausforderung dar, da es
 Aufgabe|Komplexität des Einbaus|Grobe erste Zeitschätzung|Hinweis
 --------------|--------------|--------------|--------------
 Schnittstellen-Analyse|Gering|3h|Überprüfung welche Schnittstellen Google Tasks anbietet und welche wir benötigen
-Google Schnittstelle vom Backend aus ansprechen/synchronisieren|Mittel|10h Schnittstelle von Google mit Create/Update/Delete ansprechen
+Google Schnittstelle vom Backend aus ansprechen/synchronisieren|Mittel|10h|Schnittstelle von Google mit Create/Update/Delete ansprechen
 TODO Funktionalität im Backend einbauen|Gering|3h|Schnittstellen für Create/Update/Delete einrichten 
 TODO Funktionalität im Frontend einbauen|Gering|6h|Weiteres Widget muss hinzugefügt werden und das Anzeigen und Bearbeiten von TODOs ermöglichen
 
