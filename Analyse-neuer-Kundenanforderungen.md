@@ -4,7 +4,7 @@ Am 17.04.2024 gab es einen Kundentermin an welchem neue Anforderungen an das Pro
 
 Die erste Anforderung betrifft eine Integration mit Instagram. Ein Teilnehmer eines Events soll ein OnePager aus den Eventinformationen generieren können. Dieser OnePager kann anschließend auf verschiedenen Social Media Plattformen als Story hochgeladen werden.
 
-Die zweite Anforderung ist eine Integration von einer bestehenden TODO App in Get2Gether. Als Beispiel wurde hier Google Tasks genannt. Bestehende TODOs sollen in Get2Gether zu einem Event angezeigt werden. TODOs sollen auch erstellt und integriert werden
+Die zweite Anforderung ist eine Integration von einer bestehenden TODO App in Get2Gether. Als Beispiel wurde hier Google Tasks genannt. Bestehende TODOs sollen in Get2Gether zu einem Event angezeigt werden. TODOs sollen auch erstellt und mit Google synchronisiert werden
 
 ### Analyse des OnePagers
 
