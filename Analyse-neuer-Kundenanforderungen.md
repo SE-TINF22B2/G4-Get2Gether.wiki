@@ -14,7 +14,15 @@ Button zur Erstellung im Frontend|Gering|2h|Der Button kann auf der Eventsübers
 Backend Logik|Gering|4h|Eventinformationen müssen geladen und an einen PDF/Image Erzeuger gesendet werden
 PDF/Image Erzeuger einrichten|Mittel|15h|Ein passender PDF/Image erzeuger muss gefunden und konfiguriert werden
 
+Architektonisch stellt dieses Feature keine größere Herausforderung dar, da es unabhängig von bisherigen Entwicklungen integriert werden kann. 
 
+### Analyse der TODO App Integration
 
 Aufgabe|Komplexität des Einbaus|Grobe erste Zeitschätzung|Hinweis
 --------------|--------------|--------------|--------------
+Schnittstellen-Analyse|Gering|3h|Überprüfung welche Schnittstellen Google Tasks anbietet und welche wir benötigen
+Google Schnittstelle vom Backend aus ansprechen/synchronisieren|Mittel|10h Schnittstelle von Google mit Create/Update/Delete ansprechen
+TODO Funktionalität im Backend einbauen|Gering|3h|Schnittstellen für Create/Update/Delete einrichten 
+TODO Funktionalität im Frontend einbauen|Gering|6h|Weiteres Widget muss hinzugefügt werden und das Anzeigen und Bearbeiten von TODOs ermöglichen
+
+Auf Grund der modularen Widgets kann das Feature recht einfach über ein weiteres Widget integriert werden. Bestehende Architektur muss nicht verändert werden. Die Funktionalität kann einfach als weiteres Feature unabhängig bestehender Entwicklungen implementiert werden. Die Komplexität liegt hierbei beim Ansprechen der Google Schnittstelle
