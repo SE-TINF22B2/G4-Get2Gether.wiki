@@ -32,7 +32,7 @@ void should<Was wird erwartet?>() {
 ```
 
 > [!IMPORTANT]  
-> Eine Testmethode sollte nur **einen Aspekt testen**.
+> Eine Testmethode sollte jeweils nur **einen Aspekt testen**.
 
 ### ArchUnit Tests
 Eine weitere wichtiger Aspekt in der Softwarequalitätssicherung ist die Einhaltung der Architekturvorgaben.
