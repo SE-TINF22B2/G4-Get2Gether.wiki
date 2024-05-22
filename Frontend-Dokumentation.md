@@ -13,13 +13,13 @@
 Als Komponentenbibliothek wird [Angular Material](https://material.angular.io/) verwendet. Um die neueste Version des [Material Design](https://material.io) nutzen zu können, wurde zum Zeitpunkt der Entwicklung das Zusatzpaket [`@angular/material-experimental`](https://github.com/angular/components/tree/main/src/material-experimental) benötigt.
 
 ## Frontend Struktur
-Die Verzeichnisstruktur entspricht einer typischen Angular Anwendung.
+Die Verzeichnisstruktur entspricht einer typischen Angular Anwendung (siehe [Angular Doku](https://angular.io/guide/file-structure)).
 
 Vereinfachte Übersicht der Verzeichnisstruktur des Frontend:
 ```
 frontend
 └── src
-    ├── app                            < Angular Anwendung
+    ├── app                            < Anwendungsverzeichnis
     │   ├── dashboard                  < Dashboard Komponenten
     │   │   ├── dashboard-content
     │   │   ├── side-menu
