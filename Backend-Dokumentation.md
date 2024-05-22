@@ -1,4 +1,4 @@
-## Backend
+## Dependencies
 Das Backend basiert auf Java und nutzt das [Spring Boot](https://spring.io/projects/spring-boot) Framework.
 
 Es werden folgende Komponenten des Spring Boot Frameworks genutzt:
@@ -16,3 +16,44 @@ Zudem werden folgende Bibliotheken im Backend genutzt:
 Für die Tests werden folgende Frameworks und Bibliotheken genutzt:
 - [JUnit 5](https://junit.org/junit5/) (Java Testframework)
 - [AssertJ](https://assertj.github.io/doc/) (Fluent Assertion Bibliothek für Java)
+
+## Package Struktur
+Überblick über die Ordnerstruktur des Backends:
+```
+backend
+└── src
+    ├── main
+    │   ├── java
+    │   │   └── com.dhbw.get2gether.backend
+    │   │       ├── authentication
+    │   │       │   └── > Custom Authentication Logik für Guests
+    │   │       ├── event
+    │   │       │   ├── adapter
+    │   │       │   │   ├── in
+    │   │       │   │   └── out
+    │   │       │   ├── application
+    │   │       │   │   ├── mapper
+    │   │       │   │   │   └── EventMapper.java
+    │   │       │   │   └── EventService.java
+    │   │       │   └── model
+    │   │       │       ├── Event.java
+    │   │       │       ├── EventCreateCommand.java
+    │   │       │       ├── EventDetailDto.java
+    │   │       │       └── > weitere Model-Klassen...
+    │   │       ├── user
+    │   │       │   ├── adapter
+    │   │       │   │   └── ...
+    │   │       │   ├── application
+    │   │       │   │   └── ...
+    │   │       │   └── model
+    │   │       │       └── ...
+    │   │       └── widget
+    │   │           └── ...
+    │   └── resources
+    │       └── > Statische Assets (CSS, Bilder) und HTML Templates
+    └── test
+        └── java
+            └── com.dhbw.get2gether.backend
+                └── > Testklassen
+```
+
