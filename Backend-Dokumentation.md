@@ -1,3 +1,14 @@
+## Quick Facts
+|                 |                                                                               |
+|-----------------|-------------------------------------------------------------------------------|
+| **Verzeichnis** | [`./backend`](https://github.com/SE-TINF22B2/G4-Get2Gether/tree/main/backend) |
+| **Lokale URL**  | http://localhost:8080                                                         |
+| **Sprache**     | Java                                                                          |
+| **Framework**   | Spring Boot                                                                   |
+| **Build Tool**  | Gradle                                                                        |
+| **Architektur** | Hexagonale Architektur                                                        |
+|                 |                                                                               |
+
 ## Dependencies
 Das Backend basiert auf Java und nutzt das [Spring Boot](https://spring.io/projects/spring-boot) Framework.
 
@@ -8,7 +19,7 @@ Es werden folgende Komponenten des Spring Boot Frameworks genutzt:
 - [Spring Security](https://spring.io/projects/spring-security) (Authentifikation und Zugriffskontrolle)
 - [Spring OAuth2 Client](https://docs.spring.io/spring-security/reference/servlet/oauth2/index.html) (Integration von OAuth2 Providern, wie z.B. Google OAuth)
 
-Zudem werden folgende Bibliotheken im Backend genutzt:
+Zudem werden folgende Bibliotheken genutzt:
 - [Mapstruct](https://mapstruct.org/) (Mapper für Java Objekte)
 - [Lombok](https://projectlombok.org/) (Annotations für automatisierte Codegenerierung von Gettern/Settern/Builder und mehr)
 - [springdoc-openapi](https://springdoc.org/) (Automatische Generierung von einer OpenAPI 3 Spezifikation und Bereitstellung mittels Swagger-UI)
