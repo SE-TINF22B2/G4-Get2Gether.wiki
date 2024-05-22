@@ -125,3 +125,9 @@ sequenceDiagram
     EventService->>-EventController: EventDto(id=1234)
     EventController-->>-Alice: EventDto(id=1234)
 ```
+
+## Security: Authentication und Authorization
+Für die Authentication und Zugriffskontrolle wird Spring Security genutzt. Die Authentication mittels OAuth2 wird dabei vom Spring OAuth2 Client übermommen. Die eigene Authentication-Logik für Gäste ist im [`authentication`](https://github.com/SE-TINF22B2/G4-Get2Gether/tree/main/backend/src/main/java/com/dhbw/get2gether/backend/authentication) Package zu finden.
+
+In der [`SecurityConfig`](https://github.com/SE-TINF22B2/G4-Get2Gether/blob/main/backend/src/main/java/com/dhbw/get2gether/backend/SecurityConfig.java) Klasse wird die Zugriffskontrolle auf URL-Ebene konfiguriert (Stichwort: **SecurityFilterChain**).
+Die Zugriffskontrolle einzelner Nutzer auf bestimmte Resourcen wird in den jeweiligen Service-Klassen umgesetzt.
