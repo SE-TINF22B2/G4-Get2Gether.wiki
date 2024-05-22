@@ -14,3 +14,40 @@ Als Komponentenbibliothek wird [Angular Material](https://material.angular.io/) 
 
 ## Frontend Struktur
 Die Verzeichnisstruktur entspricht einer typischen Angular Anwendung.
+
+Vereinfachte Übersicht der Verzeichnisstruktur des Frontend:
+```
+frontend
+└── src
+    ├── app                            < Angular Anwendung
+    │   ├── dashboard                  < Dashboard Komponenten
+    │   │   ├── dashboard-content
+    │   │   ├── side-menu
+    │   │   └── ...
+    │   ├── eventcreation              < Event-Erstellen-Dialog
+    │   ├── eventpage                  < Event Komponenten
+    │   │   ├── default-event-page
+    │   │   ├── event-banner
+    │   │   └── ...
+    │   ├── login                      < Login-Seite
+    │   ├── splashscreen               < Lade-Seite
+    │   ├── widgets                    < Widget Komponenten
+    │   │   ├── expense-split-widget
+    │   │   ├── maps-widget
+    │   │   └── ...
+    │   ├── app.component.ts
+    │   ├── app.module.ts
+    │   ├── app-routing.ts             < Routing Konfiguration
+    │   ├── is-authenticated.guard.ts  < AuthGuard
+    │   └── ...
+    ├── assets                         < Statische Assets (Bilder)
+    ├── environment                    < Umgebungsvariablen
+    ├── model                          < Model-Klassen
+    ├── services                       < Service-Klassen
+    └── styles                         < SCSS Styles
+```
+
+## Datenaustausch mit dem Backend
+Das Frontend kommuniziert mit dem Backend über die REST-API. Die Aufrufe der API-Endpunkte sind in den jeweiligen Service-Klassen implementiert. Die einzelnen Komponenten können wiederrum die Service-Klassen nutzen, um Daten vom Backend abzurufen oder Änderungen an das Backend zu senden.
+
+Das durch die API vorgegebene Schema der Nutzdaten wird im Frontend durch TypeScript Typen in den jeweiligen Model-Klassen definiert.
