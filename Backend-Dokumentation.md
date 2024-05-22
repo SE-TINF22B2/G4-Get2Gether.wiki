@@ -30,9 +30,9 @@ Für die Tests werden folgende Frameworks und Bibliotheken genutzt:
 - [ArchUnit](https://www.archunit.org/) (Unit-Tests zur Architekturüberprüfung)
 
 ## Backend Struktur
-Als Build-Tool nutzt das Backend [Gradle](https://gradle.org/). Demnach entspricht die Ordnerstuktur eines typischen Gradle Projekts.
+Als Build-Tool wird im Backend [Gradle](https://gradle.org/) genutzt. Daher entspricht die Ordnerstruktur einem typischen Gradle-Projekt.
 
-Überblick über die Ordnerstruktur des Backends:
+Vereinfachte Übersicht der Verzeichnisstruktur des Backends:
 ```
 backend
 └── src
@@ -71,21 +71,24 @@ backend
                 └── > Testklassen
 ```
 
-Die Packages sind nach Features unterteilt (User, Event, Widget), die jeweils den selben Aufbau haben.
+Die Packages sind nach Features unterteilt (User, Event, Widget), die jeweils den selben Aufbau haben. Im `resources` Ordner befinden sich die HTML Templates und Assets für die Landingpage und Fehlerseiten.
+
+Die Packages der einzelnen Features sind entsprechend der genutzten Hexagonalen Architektur in `adapter`, `application` und `model` unterteilt.
+Im Abschnitt [Architektur](#architektur) wird nochmal gesondert auf die Architektur eingegangen.
 
 Packagestruktur am Beispiel vom Event Feature:
 ```
 event
 ├── adapter
-│   ├── in (eingehende Adapter)
-│   │   └── EventController.java
-│   └── out (ausgehende Adapter)
-│       └── EventRepository.java
-├── application
-│   ├── mapper
+│   ├── in                          < eingehende Adapter
+│   │   └── EventController.java    < REST Controller
+│   └── out                         < ausgehende Adapter
+│       └── EventRepository.java    < MongoDB Adapter
+├── application                     < Use-Case Ebene
+│   ├── mapper                      < Mapper für Model-Klassen
 │   │   └── EventMapper.java
 │   └── EventService.java
-└── model
+└── model                           < Domain-Klassen (Entities, DTOs, etc.)
     ├── Event.java
     ├── EventCreateCommand.java
     ├── EventDetailDto.java
@@ -93,9 +96,9 @@ event
 ```
 
 ## Architektur
-Die Architektur des Backends orientiert sich an der **Hexagonalen Architektur** (auch unter _Ports and Adapters_ bekannt). Die Grundgedanke der Hexagonalen Architektur ist die Trennung zwischen Domain und externen Abhängigkeiten. Domain-Klassen sollen nur von anderen Domain-Klassen abhängen und keine Beziehung zu externen Abhängigkeiten besitzen, wie z.B. Webcontroller und der Persistent.
+Die Architektur des Backends orientiert sich an der **Hexagonalen Architektur** (auch unter _Ports and Adapters_ bekannt). Der Grundgedanke der Hexagonalen Architektur ist die Trennung der Domain von anderen Abhängigkeiten. Domain-Klassen sollen nur von anderen Domain-Klassen abhängen und keine Beziehung zu externen Abhängigkeiten besitzen, wie z.B. Webcontroller und der Persistent. Dadurch kann die Domain-Logik leicht erweitert und getestet werden. Zudem können externe Systeme, wie z.B. die Datenbank, durch ein anderes ersetzt werden, ohne dass die Anwendungslogik angepasst werden muss.
 
-Wie in untenstehender Abbildung zu sehen, zeigen alle Abhängigkeiten nur nach innen, also zu den Domain-Entities und der Domain-Logik. Zwischen externen Adaptern und der Domain stehen die Use-Cases. In unserem Projekt werden die Use-Cases durch die jeweiligen Services implementiert.
+Wie in der untenstehender Abbildung zu sehen, zeigen alle Abhängigkeiten nur nach innen, also zu den Domain-Entities und der Domain-Logik. Zwischen externen Adaptern und der Domain stehen die Use-Cases, welche somit als Vermittler zwischen eingehenden/ausgehenden Adaptern und der Domain fungieren. In unserem Projekt werden die Use-Cases in Form von Service-Klassen implementiert.
 
 ![Hexagonale Architektur](https://github.com/SE-TINF22B2/G4-Get2Gether/assets/29163322/4be9d30c-2351-45b0-bd5e-9e738fded1ae)
 
