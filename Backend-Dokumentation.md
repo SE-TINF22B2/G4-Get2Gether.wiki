@@ -102,4 +102,23 @@ Wie in untenstehender Abbildung zu sehen, zeigen alle Abhängigkeiten nur nach i
 ## Datenfluss eines API-Aufrufs
 Als Beispiel soll der Datenfluss anhand des Use-Cases "Daten eines Events aufrufen" gezeigt werden.
 
-Der API-Aufruf wird vom jeweiligen Controller entgegengenommen - hier `EventController`. Dieser ruft den `EventService` auf und übergibt eventuelle Daten. Der `EventService` lädt das Event aus der Datenbank mittels dem `EventRepository` und wandelt dies mittels dem `EventMapper` in ein für die API passendes Model `EventDetailDto` um. Der `EventController` erhält das `EventDetailDto` und schickt dies als Antwort des API-Anrufs zurück.
+Der API-Aufruf wird vom jeweiligen Controller entgegengenommen - hier `EventController`. Dieser ruft den `EventService` auf und übergibt eventuelle Daten. Der `EventService` lädt das Event aus der Datenbank mittels dem `EventRepository` und wandelt dies mittels dem `EventMapper` in ein für die API passendes Model `EventDto` um. Der `EventController` erhält das `EventDto` und schickt dies als Antwort des API-Anrufs zurück.
+
+```mermaid
+sequenceDiagram
+    actor Alice
+    Alice-->>+EventController: /event/1234
+    EventController->>+EventService: getEvent(Alice, 1234)
+    participant EventMapper
+    EventService->>+EventRepository: getById(1234)
+    box Gray Database
+    participant MongoDB
+    end
+    EventRepository-->>+MongoDB: query(1234)
+    MongoDB-->>-EventRepository: Event(id=1234)
+    EventRepository->>-EventService: Event(id=1234)
+    EventService->>+EventMapper: mapToDto(Event(id=1234))
+    EventMapper->>-EventService: EventDto(id=1234)
+    EventService->>-EventController: EventDto(id=1234)
+    EventController-->>-Alice: EventDto(id=1234)
+```
