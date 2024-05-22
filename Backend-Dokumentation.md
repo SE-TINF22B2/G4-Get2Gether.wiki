@@ -3,6 +3,7 @@
 |-----------------|-------------------------------------------------------------------------------|
 | **Verzeichnis** | [`./backend`](https://github.com/SE-TINF22B2/G4-Get2Gether/tree/main/backend) |
 | **Lokale URL**  | http://localhost:8080                                                         |
+| **Swagger-UI**  | http://localhost:8080/swagger-ui/index.html                                   |
 | **Sprache**     | Java                                                                          |
 | **Framework**   | Spring Boot                                                                   |
 | **Build Tool**  | Gradle                                                                        |
