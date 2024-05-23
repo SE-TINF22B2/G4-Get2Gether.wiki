@@ -15,6 +15,12 @@
 - [Komponentendiagramm](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Komponentendiagram)
 - [Kundenanforderungen](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Analyse-neuer-Kundenanforderungen)
 
+🛠️ [Technische Dokumentation](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Technische-Dokumentation)
+- [Technologieauswahl](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Technologieauswahl)
+- [Backend Dokumentation](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Backend-Dokumentation)
+- [Frontend Dokumentation](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Frontend-Dokumentation)
+- [Login und Authorization](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Login-und-Authorization)
+
 ⌚ [Sprintplanung](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Zeitplanung)
 
 ## Weiteres
@@ -25,9 +31,3 @@
 📑 [Glossar](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Glossar)
      (hier sind Begriffe zum Projekt erklär)
 
-
-🛠️ [Technische Dokumentation](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Technische-Dokumentation)
-- [Technologieauswahl](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Technologieauswahl)
-- [Backend Dokumentation](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Backend-Dokumentation)
-- [Frontend Dokumentation](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Frontend-Dokumentation)
-- [Login und Authorization](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Login-und-Authorization)
