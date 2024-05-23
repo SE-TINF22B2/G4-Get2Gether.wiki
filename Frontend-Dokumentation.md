@@ -51,3 +51,19 @@ frontend
 Das Frontend kommuniziert mit dem Backend über die REST-API. Die Aufrufe der API-Endpunkte sind in den jeweiligen Service-Klassen implementiert. Die einzelnen Komponenten können wiederrum die Service-Klassen nutzen, um Daten vom Backend abzurufen oder Änderungen an das Backend zu senden.
 
 Das durch die API vorgegebene Schema der Nutzdaten wird im Frontend durch TypeScript Typen in den jeweiligen Model-Klassen definiert.
+Als Beispiel soll der Datenfluss anhand des Use-Cases "Neues Event erstellen" gezeigt werden.
+
+Der Dialog erstellt beim Speichern ein `CreateEventCommand` Objekt, welches im näcshten Schritt and die Elterncomponente weitergegeben wird. In der `ProfileMenuComponent` wird die Servie-Klasse aufgerufen, welche den Http-Aufruf an das Backend durchführt. Die Antwort wird bis zur `ProfileMenuComponent` wieder zurückgegeben, welche anhand dieser die neue Eventseite aufruft und dem User anzeigt.
+```mermaid
+sequenceDiagram
+    actor Alice
+    Alice->>CreateEventDialogComponent: Speichern-Button drücken
+    CreateEventDialogComponent->>ProfileMenuComponent: closeDialog(CreateEventCommand)
+    ProfileMenuComponent->>EventService: createEvent(CreateEventCommand)
+    EventService-->>Backend: http(CreateEventCommand)
+    box Gray Database
+    participant Backend
+    end
+    Backend-->>EventService: response(Event)
+    EventService->>Alice: Redirect zur Eventseite
+```
