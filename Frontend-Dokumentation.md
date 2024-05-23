@@ -65,5 +65,6 @@ sequenceDiagram
     participant Backend
     end
     Backend-->>EventService: response(Event)
-    EventService->>Alice: Redirect zur Eventseite
+    EventService->>ProfileMenuComponent: response(Event)
+    ProfileMenuComponent->>Alice: Redirect zur Eventseite
 ```
