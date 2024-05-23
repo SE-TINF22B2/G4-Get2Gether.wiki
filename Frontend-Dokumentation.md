@@ -20,11 +20,11 @@ Vereinfachte Übersicht der Verzeichnisstruktur des Frontend:
 frontend
 └── src
     ├── app                            < Anwendungsverzeichnis
+    |   ├── create-event               < Event-Erstellen-Dialog
     │   ├── dashboard                  < Dashboard Komponenten
     │   │   ├── dashboard-content
     │   │   ├── side-menu
     │   │   └── ...
-    │   ├── eventcreation              < Event-Erstellen-Dialog
     │   ├── eventpage                  < Event Komponenten
     │   │   ├── default-event-page
     │   │   ├── event-banner
