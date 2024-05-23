@@ -53,7 +53,7 @@ Das Frontend kommuniziert mit dem Backend über die REST-API. Die Aufrufe der AP
 Das durch die API vorgegebene Schema der Nutzdaten wird im Frontend durch TypeScript Typen in den jeweiligen Model-Klassen definiert.
 Als Beispiel soll der Datenfluss anhand des Use-Cases "Neues Event erstellen" gezeigt werden.
 
-Der Dialog erstellt beim Speichern ein `CreateEventCommand` Objekt, welches im näcshten Schritt and die Elterncomponente weitergegeben wird. In der `ProfileMenuComponent` wird die Servie-Klasse aufgerufen, welche den Http-Aufruf an das Backend durchführt. Die Antwort wird bis zur `ProfileMenuComponent` wieder zurückgegeben, welche anhand dieser die neue Eventseite aufruft und dem User anzeigt.
+Der Dialog erstellt beim Speichern ein `CreateEventCommand` Objekt, welches im nächsten Schritt and die Elterncomponente weitergegeben wird. In der `ProfileMenuComponent` wird die Servie-Klasse aufgerufen, welche den Http-Aufruf an das Backend durchführt. Die Antwort wird bis zur `ProfileMenuComponent` wieder zurückgegeben, welche anhand dieser die neue Eventseite aufruft und dem User anzeigt.
 ```mermaid
 sequenceDiagram
     actor Alice
