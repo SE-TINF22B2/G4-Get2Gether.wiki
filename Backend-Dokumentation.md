@@ -133,7 +133,7 @@ Für die Authentication und Zugriffskontrolle wird Spring Security genutzt. Die 
 In der [`SecurityConfig`](https://github.com/SE-TINF22B2/G4-Get2Gether/blob/main/backend/src/main/java/com/dhbw/get2gether/backend/SecurityConfig.java) Klasse wird die Zugriffskontrolle auf URL-Ebene konfiguriert (Stichwort: **SecurityFilterChain**).
 Die Zugriffskontrolle einzelner Nutzer auf bestimmte Resourcen wird in den jeweiligen Service-Klassen umgesetzt.
 
-In den Services wird die Zugriffskontrolle auf Methoden-Ebene durch die Spring Security Annotations `@PreAuthorize` und `@PostAuthorize` umgesetzt.
+In den Services wird die Zugriffskontrolle auf Methoden-Ebene durch die Spring Security Annotations `@PreAuthorize` und `@PostAuthorize` umgesetzt.  
 Mit der `@PreAuthorize` Annotation kann geprüft werden, ob der Nutzer im aktuellen SecurityContext Zugriff auf eine Methode hat, bevor diese ausgeführt wird.  
 Mit der `@PreAuthorize` Annotation wird zuerst die Methode ausgeführt und dann geprüft, ob der Benutzer Zugriff auf die Methode hat. Dies hat den Vorteil, dass auf den Rückgabewert zugegriffen werden kann und somit überprüft werden kann, ob der Benutzer berechtigt ist, auf die jeweilige Ressource zuzugreifen.
 
