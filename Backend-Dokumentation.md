@@ -144,6 +144,7 @@ public Event createEvent(AuthenticatedPrincipal principal, EventCreateCommand ev
     // ...
 }
 
+// Info: userAuthorizationService.isAuthorized() prüft, ob der Principal zu den angefragten User-Objekt gehört
 @PostAuthorize("@userAuthorizationService.isAuthorized(principal, returnObject) OR hasRole('ADMIN')")
 public User getUserById(String id) {
     return userRepository.getById(id);
