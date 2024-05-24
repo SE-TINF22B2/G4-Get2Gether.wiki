@@ -135,7 +135,7 @@ Die Zugriffskontrolle einzelner Nutzer auf bestimmte Resourcen wird in den jewei
 
 In den Services wird die Zugriffskontrolle auf Methoden-Ebene durch die Spring Security Annotations `@PreAuthorize` und `@PostAuthorize` umgesetzt.  
 Mit der `@PreAuthorize` Annotation kann geprüft werden, ob der Nutzer im aktuellen SecurityContext Zugriff auf eine Methode hat, bevor diese ausgeführt wird.  
-Mit der `@PreAuthorize` Annotation wird zuerst die Methode ausgeführt und dann geprüft, ob der Benutzer Zugriff auf die Methode hat. Dies hat den Vorteil, dass auf den Rückgabewert zugegriffen werden kann und somit überprüft werden kann, ob der Benutzer berechtigt ist, auf die jeweilige Ressource zuzugreifen.
+Mit der `@PreAuthorize` Annotation wird zuerst die Methode ausgeführt und dann geprüft, ob der Benutzer Zugriff auf die Methode hat. Dies hat den Vorteil, dass auf den Rückgabewert der Methode zugegriffen werden kann und somit überprüft werden kann, ob der Benutzer berechtigt ist, auf die jeweilige Ressource zuzugreifen.
 
 Die Zugriffsüberprüfung wird in den beiden Annotations `@PreAuthorize` und `@PostAuthorize` mittels dr [Spring Expression Language](https://docs.spring.io/spring-framework/reference/core/expressions.html) (_SpEL_) definiert. Mit _SpEL_ kann zum Beispiel die Benutzerrolle ganz einfach überprüft werden. Es lassen sich aber auch komplexere Bedingungen erstellen:
 ```java
