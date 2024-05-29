@@ -28,6 +28,7 @@ Zudem werden folgende Bibliotheken genutzt:
 Für die Tests werden folgende Frameworks und Bibliotheken genutzt:
 - [JUnit 5](https://junit.org/junit5/) (Java Testframework)
 - [AssertJ](https://assertj.github.io/doc/) (Fluent Assertion Bibliothek für Java)
+- [Mockito](https://site.mockito.org/) (Erstellen von Mock-Objekten)
 - [ArchUnit](https://www.archunit.org/) (Unit-Tests zur Architekturüberprüfung)
 
 ## Backend Struktur
