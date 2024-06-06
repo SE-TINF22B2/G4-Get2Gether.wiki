@@ -21,6 +21,8 @@
 
 ⌚ [Sprintplanung](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Zeitplanung)
 
+✅ [Abnahme - Get2Gether](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Abnahme-Get2Gether%E2%80%90App)
+
 ## Weiteres
 
 🎨 [Design](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Design)
