@@ -8,4 +8,4 @@ In diesem Eintrag werden alle Inhalte welche die Anforderungen betreffen dokumen
 
 🟦 [Komponentendiagramm](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Komponentendiagram)
 
-- [Kundenanforderungen](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Analyse-neuer-Kundenanforderungen)
+🙋‍♀️ [Kundenanforderungen](https://github.com/SE-TINF22B2/G4-Get2Gether/wiki/Analyse-neuer-Kundenanforderungen)
